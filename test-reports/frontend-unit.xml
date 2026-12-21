@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="320" failures="0" errors="0" time="0.046798">
+    <testsuite name="tests/comprehensive.test.ts" timestamp="2026-12-21T16:34:17.634Z" hostname="LAPTOP-00499KMM" tests="320" failures="0" errors="0" skipped="0" time="0.046798">
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-1: validates route path &quot;/&quot; starts with slash" time="0.003551">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-1: normalizes route &quot;/&quot; without trailing slash" time="0.0003551">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-1: constructs valid URL for &quot;/&quot;" time="0.0002622">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-2: validates route path &quot;/login&quot; starts with slash" time="0.0002921">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-2: normalizes route &quot;/login&quot; without trailing slash" time="0.0002595">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-2: constructs valid URL for &quot;/login&quot;" time="0.0002329">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-3: validates route path &quot;/register&quot; starts with slash" time="0.0003169">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-3: normalizes route &quot;/register&quot; without trailing slash" time="0.0002126">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-3: constructs valid URL for &quot;/register&quot;" time="0.0002403">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-4: validates route path &quot;/dashboard&quot; starts with slash" time="0.0002867">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-4: normalizes route &quot;/dashboard&quot; without trailing slash" time="0.0001586">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-4: constructs valid URL for &quot;/dashboard&quot;" time="0.0001306">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-5: validates route path &quot;/planner&quot; starts with slash" time="0.0001009">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-5: normalizes route &quot;/planner&quot; without trailing slash" time="0.0000927">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-5: constructs valid URL for &quot;/planner&quot;" time="0.0000909">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-6: validates route path &quot;/syllabus&quot; starts with slash" time="0.0001241">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-6: normalizes route &quot;/syllabus&quot; without trailing slash" time="0.0000752">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-6: constructs valid URL for &quot;/syllabus&quot;" time="0.0000741">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-7: validates route path &quot;/notes&quot; starts with slash" time="0.0002232">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-7: normalizes route &quot;/notes&quot; without trailing slash" time="0.0001449">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-7: constructs valid URL for &quot;/notes&quot;" time="0.000171">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-8: validates route path &quot;/practice&quot; starts with slash" time="0.0001294">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-8: normalizes route &quot;/practice&quot; without trailing slash" time="0.0001029">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-8: constructs valid URL for &quot;/practice&quot;" time="0.0001573">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-9: validates route path &quot;/tutor&quot; starts with slash" time="0.0002018">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-9: normalizes route &quot;/tutor&quot; without trailing slash" time="0.0001506">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-9: constructs valid URL for &quot;/tutor&quot;" time="0.0001176">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-10: validates route path &quot;/coding&quot; starts with slash" time="0.0001953">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-10: normalizes route &quot;/coding&quot; without trailing slash" time="0.0001884">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-10: constructs valid URL for &quot;/coding&quot;" time="0.0001556">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-11: validates route path &quot;/rooms&quot; starts with slash" time="0.0001655">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-11: normalizes route &quot;/rooms&quot; without trailing slash" time="0.0001032">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-11: constructs valid URL for &quot;/rooms&quot;" time="0.0005202">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-12: validates route path &quot;/portfolio&quot; starts with slash" time="0.0002631">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-12: normalizes route &quot;/portfolio&quot; without trailing slash" time="0.0001101">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-12: constructs valid URL for &quot;/portfolio&quot;" time="0.000129">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-13: validates route path &quot;/reports&quot; starts with slash" time="0.0001006">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-13: normalizes route &quot;/reports&quot; without trailing slash" time="0.0002186">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-13: constructs valid URL for &quot;/reports&quot;" time="0.0001353">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-14: validates route path &quot;/settings&quot; starts with slash" time="0.0001281">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-14: normalizes route &quot;/settings&quot; without trailing slash" time="0.0000771">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-14: constructs valid URL for &quot;/settings&quot;" time="0.0000691">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-15: validates route path &quot;/resources&quot; starts with slash" time="0.0000748">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-15: normalizes route &quot;/resources&quot; without trailing slash" time="0.0000581">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-15: constructs valid URL for &quot;/resources&quot;" time="0.0000775">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-16: validates route path &quot;/concept-maps&quot; starts with slash" time="0.0000667">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-16: normalizes route &quot;/concept-maps&quot; without trailing slash" time="0.0000904">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-16: constructs valid URL for &quot;/concept-maps&quot;" time="0.0000795">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-17: validates route path &quot;/question-papers&quot; starts with slash" time="0.0001151">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-17: normalizes route &quot;/question-papers&quot; without trailing slash" time="0.0000747">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-17: constructs valid URL for &quot;/question-papers&quot;" time="0.0000669">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-18: validates route path &quot;/semester&quot; starts with slash" time="0.0000834">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-18: normalizes route &quot;/semester&quot; without trailing slash" time="0.0000534">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-18: constructs valid URL for &quot;/semester&quot;" time="0.0000686">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-19: validates route path &quot;/studio&quot; starts with slash" time="0.0000619">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-19: normalizes route &quot;/studio&quot; without trailing slash" time="0.0000514">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-19: constructs valid URL for &quot;/studio&quot;" time="0.00012">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-20: validates route path &quot;/partners&quot; starts with slash" time="0.0001373">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-NORM-20: normalizes route &quot;/partners&quot; without trailing slash" time="0.0001219">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-ROUTE-URL-20: constructs valid URL for &quot;/partners&quot;" time="0.0000951">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-1: validates subject &quot;Mathematics&quot; length" time="0.0003633">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-1: generates URL slug for &quot;Mathematics&quot;" time="0.0003738">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-1: computes badge initials for &quot;Mathematics&quot;" time="0.0002941">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-1: case-insensitive search matches &quot;Mathematics&quot;" time="0.0001894">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-1: serializes subject &quot;Mathematics&quot; payload" time="0.0001937">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-2: validates subject &quot;Physics&quot; length" time="0.0001711">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-2: generates URL slug for &quot;Physics&quot;" time="0.0002625">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-2: computes badge initials for &quot;Physics&quot;" time="0.0001304">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-2: case-insensitive search matches &quot;Physics&quot;" time="0.0002005">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-2: serializes subject &quot;Physics&quot; payload" time="0.0001345">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-3: validates subject &quot;Chemistry&quot; length" time="0.0001109">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-3: generates URL slug for &quot;Chemistry&quot;" time="0.0000982">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-3: computes badge initials for &quot;Chemistry&quot;" time="0.0001036">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-3: case-insensitive search matches &quot;Chemistry&quot;" time="0.0000935">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-3: serializes subject &quot;Chemistry&quot; payload" time="0.0000973">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-4: validates subject &quot;Biology&quot; length" time="0.000091">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-4: generates URL slug for &quot;Biology&quot;" time="0.0001525">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-4: computes badge initials for &quot;Biology&quot;" time="0.0001121">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-4: case-insensitive search matches &quot;Biology&quot;" time="0.0000837">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-4: serializes subject &quot;Biology&quot; payload" time="0.0000886">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-5: validates subject &quot;Computer Science&quot; length" time="0.0000751">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-5: generates URL slug for &quot;Computer Science&quot;" time="0.0000745">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-5: computes badge initials for &quot;Computer Science&quot;" time="0.0001258">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-5: case-insensitive search matches &quot;Computer Science&quot;" time="0.0000865">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-5: serializes subject &quot;Computer Science&quot; payload" time="0.0001063">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-6: validates subject &quot;Data Structures&quot; length" time="0.0000977">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-6: generates URL slug for &quot;Data Structures&quot;" time="0.0000741">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-6: computes badge initials for &quot;Data Structures&quot;" time="0.0001449">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-6: case-insensitive search matches &quot;Data Structures&quot;" time="0.0001072">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-6: serializes subject &quot;Data Structures&quot; payload" time="0.0000859">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-7: validates subject &quot;Algorithms&quot; length" time="0.0000712">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-7: generates URL slug for &quot;Algorithms&quot;" time="0.0000945">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-7: computes badge initials for &quot;Algorithms&quot;" time="0.0000888">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-7: case-insensitive search matches &quot;Algorithms&quot;" time="0.00007">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-7: serializes subject &quot;Algorithms&quot; payload" time="0.0000659">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-8: validates subject &quot;Operating Systems&quot; length" time="0.0000584">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-8: generates URL slug for &quot;Operating Systems&quot;" time="0.0000598">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-8: computes badge initials for &quot;Operating Systems&quot;" time="0.0000685">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-8: case-insensitive search matches &quot;Operating Systems&quot;" time="0.0000575">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-8: serializes subject &quot;Operating Systems&quot; payload" time="0.0002081">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-9: validates subject &quot;Databases&quot; length" time="0.0000955">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-9: generates URL slug for &quot;Databases&quot;" time="0.0000883">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-9: computes badge initials for &quot;Databases&quot;" time="0.0000773">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-9: case-insensitive search matches &quot;Databases&quot;" time="0.0000857">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-9: serializes subject &quot;Databases&quot; payload" time="0.0000792">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-10: validates subject &quot;Networks&quot; length" time="0.0000749">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-10: generates URL slug for &quot;Networks&quot;" time="0.0000677">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-10: computes badge initials for &quot;Networks&quot;" time="0.0000714">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-10: case-insensitive search matches &quot;Networks&quot;" time="0.0000658">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-10: serializes subject &quot;Networks&quot; payload" time="0.0000738">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-11: validates subject &quot;Machine Learning&quot; length" time="0.0000591">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-11: generates URL slug for &quot;Machine Learning&quot;" time="0.0000666">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-11: computes badge initials for &quot;Machine Learning&quot;" time="0.0000632">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-11: case-insensitive search matches &quot;Machine Learning&quot;" time="0.0000622">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-11: serializes subject &quot;Machine Learning&quot; payload" time="0.0000657">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-12: validates subject &quot;Artificial Intelligence&quot; length" time="0.0000598">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-12: generates URL slug for &quot;Artificial Intelligence&quot;" time="0.0000993">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-12: computes badge initials for &quot;Artificial Intelligence&quot;" time="0.0000746">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-12: case-insensitive search matches &quot;Artificial Intelligence&quot;" time="0.0000804">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-12: serializes subject &quot;Artificial Intelligence&quot; payload" time="0.0000739">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-13: validates subject &quot;Compiler Design&quot; length" time="0.0000566">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-13: generates URL slug for &quot;Compiler Design&quot;" time="0.0000593">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-13: computes badge initials for &quot;Compiler Design&quot;" time="0.0000841">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-13: case-insensitive search matches &quot;Compiler Design&quot;" time="0.0000877">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-13: serializes subject &quot;Compiler Design&quot; payload" time="0.000111">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-14: validates subject &quot;Software Engineering&quot; length" time="0.0000896">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-14: generates URL slug for &quot;Software Engineering&quot;" time="0.0001329">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-14: computes badge initials for &quot;Software Engineering&quot;" time="0.0000683">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-14: case-insensitive search matches &quot;Software Engineering&quot;" time="0.0000709">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-14: serializes subject &quot;Software Engineering&quot; payload" time="0.0000957">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-15: validates subject &quot;Discrete Math&quot; length" time="0.0000805">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-15: generates URL slug for &quot;Discrete Math&quot;" time="0.0000611">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-15: computes badge initials for &quot;Discrete Math&quot;" time="0.0000607">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-15: case-insensitive search matches &quot;Discrete Math&quot;" time="0.0000782">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-15: serializes subject &quot;Discrete Math&quot; payload" time="0.0000762">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-16: validates subject &quot;Linear Algebra&quot; length" time="0.0000576">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-16: generates URL slug for &quot;Linear Algebra&quot;" time="0.0000951">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-16: computes badge initials for &quot;Linear Algebra&quot;" time="0.0000638">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-16: case-insensitive search matches &quot;Linear Algebra&quot;" time="0.0000566">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-16: serializes subject &quot;Linear Algebra&quot; payload" time="0.0000572">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-17: validates subject &quot;Calculus&quot; length" time="0.0000688">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-17: generates URL slug for &quot;Calculus&quot;" time="0.0001066">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-17: computes badge initials for &quot;Calculus&quot;" time="0.0001168">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-17: case-insensitive search matches &quot;Calculus&quot;" time="0.0000909">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-17: serializes subject &quot;Calculus&quot; payload" time="0.0000921">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-18: validates subject &quot;Statistics&quot; length" time="0.0000869">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-18: generates URL slug for &quot;Statistics&quot;" time="0.0000857">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-18: computes badge initials for &quot;Statistics&quot;" time="0.0000838">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-18: case-insensitive search matches &quot;Statistics&quot;" time="0.0000792">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-18: serializes subject &quot;Statistics&quot; payload" time="0.0000843">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-19: validates subject &quot;Digital Logic&quot; length" time="0.0000793">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-19: generates URL slug for &quot;Digital Logic&quot;" time="0.0000869">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-19: computes badge initials for &quot;Digital Logic&quot;" time="0.0000847">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-19: case-insensitive search matches &quot;Digital Logic&quot;" time="0.0000832">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-19: serializes subject &quot;Digital Logic&quot; payload" time="0.0000831">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-LEN-20: validates subject &quot;Cloud Computing&quot; length" time="0.000078">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SLUG-20: generates URL slug for &quot;Cloud Computing&quot;" time="0.0000805">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-BADGE-20: computes badge initials for &quot;Cloud Computing&quot;" time="0.0000823">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-SEARCH-20: case-insensitive search matches &quot;Cloud Computing&quot;" time="0.0000826">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-SUBJ-JSON-20: serializes subject &quot;Cloud Computing&quot; payload" time="0.0000847">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-1: calculates pomodoro sessions for 15 minutes" time="0.0002225">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-1: clamps task priority 1 into [1, 5]" time="0.0002997">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-2: calculates pomodoro sessions for 30 minutes" time="0.00033">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-2: clamps task priority 2 into [1, 5]" time="0.0001353">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-3: calculates pomodoro sessions for 45 minutes" time="0.0000814">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-3: clamps task priority 3 into [1, 5]" time="0.0000675">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-4: calculates pomodoro sessions for 60 minutes" time="0.0000654">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-4: clamps task priority 4 into [1, 5]" time="0.0000667">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-5: calculates pomodoro sessions for 75 minutes" time="0.0001934">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-5: clamps task priority 5 into [1, 5]" time="0.0000969">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-6: calculates pomodoro sessions for 90 minutes" time="0.0000856">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-6: clamps task priority 6 into [1, 5]" time="0.0000907">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-7: calculates pomodoro sessions for 105 minutes" time="0.0001316">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-7: clamps task priority 7 into [1, 5]" time="0.000092">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-8: calculates pomodoro sessions for 120 minutes" time="0.000081">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-8: clamps task priority 8 into [1, 5]" time="0.0001108">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-9: calculates pomodoro sessions for 135 minutes" time="0.0000739">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-9: clamps task priority 9 into [1, 5]" time="0.0000665">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-10: calculates pomodoro sessions for 150 minutes" time="0.0000737">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-10: clamps task priority 10 into [1, 5]" time="0.0000734">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-11: calculates pomodoro sessions for 165 minutes" time="0.0000602">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-11: clamps task priority 11 into [1, 5]" time="0.0000607">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-12: calculates pomodoro sessions for 180 minutes" time="0.000058">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-12: clamps task priority 12 into [1, 5]" time="0.000057">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-13: calculates pomodoro sessions for 195 minutes" time="0.0000584">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-13: clamps task priority 13 into [1, 5]" time="0.0000566">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-14: calculates pomodoro sessions for 210 minutes" time="0.0000559">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-14: clamps task priority 14 into [1, 5]" time="0.0000603">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-15: calculates pomodoro sessions for 225 minutes" time="0.0000606">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-15: clamps task priority 15 into [1, 5]" time="0.0000824">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-16: calculates pomodoro sessions for 240 minutes" time="0.0000624">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-16: clamps task priority 16 into [1, 5]" time="0.0000583">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-17: calculates pomodoro sessions for 255 minutes" time="0.0000587">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-17: clamps task priority 17 into [1, 5]" time="0.0000567">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-18: calculates pomodoro sessions for 270 minutes" time="0.0000921">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-18: clamps task priority 18 into [1, 5]" time="0.0000815">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-19: calculates pomodoro sessions for 285 minutes" time="0.0000926">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-19: clamps task priority 19 into [1, 5]" time="0.000139">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-20: calculates pomodoro sessions for 300 minutes" time="0.0001062">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-20: clamps task priority 20 into [1, 5]" time="0.0001004">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-21: calculates pomodoro sessions for 315 minutes" time="0.0001646">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-21: clamps task priority 21 into [1, 5]" time="0.0001819">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-22: calculates pomodoro sessions for 330 minutes" time="0.0001028">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-22: clamps task priority 22 into [1, 5]" time="0.0000776">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-23: calculates pomodoro sessions for 345 minutes" time="0.0000915">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-23: clamps task priority 23 into [1, 5]" time="0.0001631">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-24: calculates pomodoro sessions for 360 minutes" time="0.0000837">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-24: clamps task priority 24 into [1, 5]" time="0.0000992">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-25: calculates pomodoro sessions for 375 minutes" time="0.0000631">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-25: clamps task priority 25 into [1, 5]" time="0.0001258">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-26: calculates pomodoro sessions for 390 minutes" time="0.000061">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-26: clamps task priority 26 into [1, 5]" time="0.0000807">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-27: calculates pomodoro sessions for 405 minutes" time="0.0000567">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-27: clamps task priority 27 into [1, 5]" time="0.0001041">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-28: calculates pomodoro sessions for 420 minutes" time="0.0000895">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-28: clamps task priority 28 into [1, 5]" time="0.0001076">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-29: calculates pomodoro sessions for 435 minutes" time="0.0000963">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-29: clamps task priority 29 into [1, 5]" time="0.0000749">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-30: calculates pomodoro sessions for 450 minutes" time="0.0000678">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-30: clamps task priority 30 into [1, 5]" time="0.0000568">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-31: calculates pomodoro sessions for 465 minutes" time="0.0000802">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-31: clamps task priority 31 into [1, 5]" time="0.0000928">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-32: calculates pomodoro sessions for 480 minutes" time="0.0001845">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-32: clamps task priority 32 into [1, 5]" time="0.0001346">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-33: calculates pomodoro sessions for 495 minutes" time="0.0001508">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-33: clamps task priority 33 into [1, 5]" time="0.0000962">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-34: calculates pomodoro sessions for 510 minutes" time="0.0001626">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-34: clamps task priority 34 into [1, 5]" time="0.0000955">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-35: calculates pomodoro sessions for 525 minutes" time="0.0001209">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-35: clamps task priority 35 into [1, 5]" time="0.000093">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-36: calculates pomodoro sessions for 540 minutes" time="0.0001286">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-36: clamps task priority 36 into [1, 5]" time="0.0001236">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-37: calculates pomodoro sessions for 555 minutes" time="0.0001651">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-37: clamps task priority 37 into [1, 5]" time="0.0000973">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-38: calculates pomodoro sessions for 570 minutes" time="0.0000927">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-38: clamps task priority 38 into [1, 5]" time="0.0000938">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-39: calculates pomodoro sessions for 585 minutes" time="0.0000957">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-39: clamps task priority 39 into [1, 5]" time="0.0001175">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-40: calculates pomodoro sessions for 600 minutes" time="0.0001075">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-40: clamps task priority 40 into [1, 5]" time="0.0001024">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-41: calculates pomodoro sessions for 615 minutes" time="0.0004934">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-41: clamps task priority 41 into [1, 5]" time="0.0001134">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-42: calculates pomodoro sessions for 630 minutes" time="0.0000711">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-42: clamps task priority 42 into [1, 5]" time="0.000079">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-43: calculates pomodoro sessions for 645 minutes" time="0.0000587">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-43: clamps task priority 43 into [1, 5]" time="0.0000809">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-44: calculates pomodoro sessions for 660 minutes" time="0.0000705">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-44: clamps task priority 44 into [1, 5]" time="0.0001333">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-45: calculates pomodoro sessions for 675 minutes" time="0.0001087">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-45: clamps task priority 45 into [1, 5]" time="0.0001047">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-46: calculates pomodoro sessions for 690 minutes" time="0.0001358">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-46: clamps task priority 46 into [1, 5]" time="0.0001169">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-47: calculates pomodoro sessions for 705 minutes" time="0.0000792">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-47: clamps task priority 47 into [1, 5]" time="0.0000856">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-48: calculates pomodoro sessions for 720 minutes" time="0.0001337">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-48: clamps task priority 48 into [1, 5]" time="0.0001262">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-49: calculates pomodoro sessions for 735 minutes" time="0.0001378">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-49: clamps task priority 49 into [1, 5]" time="0.000079">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-POMO-50: calculates pomodoro sessions for 750 minutes" time="0.0000928">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-PRIO-50: clamps task priority 50 into [1, 5]" time="0.000057">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-1: sanitizes and trims user input #1" time="0.0001995">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-2: sanitizes and trims user input #2" time="0.0000642">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-3: sanitizes and trims user input #3" time="0.0000709">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-4: sanitizes and trims user input #4" time="0.0000643">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-5: sanitizes and trims user input #5" time="0.0000816">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-6: sanitizes and trims user input #6" time="0.0002005">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-7: sanitizes and trims user input #7" time="0.000155">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-8: sanitizes and trims user input #8" time="0.0000744">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-9: sanitizes and trims user input #9" time="0.0000665">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-10: sanitizes and trims user input #10" time="0.0000999">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-11: sanitizes and trims user input #11" time="0.0000776">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-12: sanitizes and trims user input #12" time="0.0000781">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-13: sanitizes and trims user input #13" time="0.0000569">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-14: sanitizes and trims user input #14" time="0.0000902">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-15: sanitizes and trims user input #15" time="0.000077">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-16: sanitizes and trims user input #16" time="0.0001198">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-17: sanitizes and trims user input #17" time="0.0000744">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-18: sanitizes and trims user input #18" time="0.0000958">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-19: sanitizes and trims user input #19" time="0.0000741">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-20: sanitizes and trims user input #20" time="0.0000773">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-21: sanitizes and trims user input #21" time="0.0000561">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-22: sanitizes and trims user input #22" time="0.000076">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-23: sanitizes and trims user input #23" time="0.0000939">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-24: sanitizes and trims user input #24" time="0.000084">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-25: sanitizes and trims user input #25" time="0.0000574">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-26: sanitizes and trims user input #26" time="0.0000523">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-27: sanitizes and trims user input #27" time="0.0000654">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-28: sanitizes and trims user input #28" time="0.0000715">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-29: sanitizes and trims user input #29" time="0.000072">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-30: sanitizes and trims user input #30" time="0.0000518">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-31: sanitizes and trims user input #31" time="0.0001066">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-32: sanitizes and trims user input #32" time="0.0000878">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-33: sanitizes and trims user input #33" time="0.0001335">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-34: sanitizes and trims user input #34" time="0.0001151">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-35: sanitizes and trims user input #35" time="0.0001252">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-36: sanitizes and trims user input #36" time="0.0000947">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-37: sanitizes and trims user input #37" time="0.0001185">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-38: sanitizes and trims user input #38" time="0.0000989">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-39: sanitizes and trims user input #39" time="0.000132">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-40: sanitizes and trims user input #40" time="0.0001358">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-41: sanitizes and trims user input #41" time="0.0001178">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-42: sanitizes and trims user input #42" time="0.000111">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-43: sanitizes and trims user input #43" time="0.0000848">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-44: sanitizes and trims user input #44" time="0.0001099">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-45: sanitizes and trims user input #45" time="0.0000863">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-46: sanitizes and trims user input #46" time="0.000112">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-47: sanitizes and trims user input #47" time="0.0000885">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-48: sanitizes and trims user input #48" time="0.0001278">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-49: sanitizes and trims user input #49" time="0.0001186">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-50: sanitizes and trims user input #50" time="0.0001285">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-51: sanitizes and trims user input #51" time="0.0000897">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-52: sanitizes and trims user input #52" time="0.0001106">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-53: sanitizes and trims user input #53" time="0.0000898">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-54: sanitizes and trims user input #54" time="0.000088">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-55: sanitizes and trims user input #55" time="0.0002968">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-56: sanitizes and trims user input #56" time="0.00012">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-57: sanitizes and trims user input #57" time="0.0001494">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-58: sanitizes and trims user input #58" time="0.0001064">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-59: sanitizes and trims user input #59" time="0.0000818">
+        </testcase>
+        <testcase classname="tests/comprehensive.test.ts" name="Frontend Comprehensive Unit Suite (320+ unique cases) &gt; FE-INPUT-60: sanitizes and trims user input #60" time="0.0001348">
+        </testcase>
+    </testsuite>
+</testsuites>

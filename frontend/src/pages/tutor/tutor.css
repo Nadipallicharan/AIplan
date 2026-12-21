@@ -1,0 +1,612 @@
+.content:has(.tutor) {
+  padding: 0;
+}
+.tutor {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  position: relative;
+  background: var(--bg);
+  overflow: auto;
+}
+.tutor-head {
+  height: 73px;
+  flex: none;
+  padding: 0 85px 0 34px;
+  flex-wrap: nowrap;
+  border-bottom: 1px solid var(--line);
+  background: var(--glass);
+}
+.tutor-head h2 {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+}
+.tutor-head h2 svg {
+  color: var(--accent);
+  fill: var(--tint);
+}
+.tutor-head > div {
+  gap: 16px;
+}
+.new-chat {
+  padding: 9px 15px;
+  border-radius: 12px;
+}
+.tutor-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 0 clamp(24px, 4vw, 68px);
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 50% 26%, var(--wash), transparent 47%),
+    radial-gradient(ellipse at 7% 52%, var(--ice), transparent 50%),
+    radial-gradient(ellipse at 95% 53%, var(--rose), transparent 48%), var(--bg);
+}
+.welcome .tutor-stage:before {
+  content: "";
+  background-image: radial-gradient(#7665e32e 0.85px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: linear-gradient(#0009, #000 30%, transparent 85%);
+  z-index: -2;
+  position: absolute;
+  inset: 0;
+}
+.welcome .tutor-stage:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: url("/waves.svg") no-repeat 50% 20%;
+  background-size: 100% 75%;
+  opacity: 0.65;
+}
+.intro {
+  flex-direction: column;
+  gap: 0;
+  padding-top: clamp(6px, 2vh, 22px);
+  text-align: center;
+  animation: appear 0.4s ease-out;
+}
+.intro .companion {
+  width: clamp(240px, 38vh, 405px);
+  max-width: 79vw;
+  margin-bottom: clamp(10px, 1.9vh, 22px);
+}
+.intro h1 {
+  font-size: clamp(30px, 3.15vw, 51px);
+  letter-spacing: -0.039em;
+  font-weight: 800;
+}
+.intro p {
+  font-size: clamp(14px, 1.1vw, 17px);
+  margin: 13px 0 clamp(22px, 4.5vh, 48px);
+  line-height: 1.6;
+}
+.composer-wrap,
+.feed {
+  width: min(100%, 840px);
+  min-width: 0;
+}
+.composer {
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(118deg, #a891ff, #afceff 43%, #debdff 77%, #afa0ff)
+      border-box;
+  border: 1.5px solid transparent;
+  border-radius: 24px;
+  box-shadow:
+    0 0 0 5px #9788f014,
+    0 16px 50px -20px #7855dc45,
+    0 4px 9px -5px #3331541a;
+  padding: 20px;
+  transition: box-shadow 0.25s;
+  min-width: 0;
+}
+.composer:focus-within {
+  box-shadow:
+    0 0 0 5px #9884ff22,
+    0 18px 52px -23px #6348ff78;
+}
+.composer textarea {
+  padding: 0 4px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  line-height: 1.6;
+  resize: none;
+  margin: 0;
+  min-height: clamp(52px, 7vh, 80px);
+  max-height: 22vh;
+  background: transparent;
+  border-radius: 0;
+}
+.composer textarea::placeholder {
+  color: var(--muted);
+  opacity: 0.83;
+}
+.composer-tools {
+  gap: 10px;
+}
+.composer-tools button:not(.send) {
+  border-radius: 25px;
+  padding: 8px 13px;
+  text-transform: capitalize;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 550;
+  background: var(--bg);
+}
+.composer-tools .send {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-left: auto;
+  padding: 0;
+  opacity: 1;
+}
+.send svg {
+  stroke-width: 2.2;
+}
+.send:disabled {
+  filter: saturate(0.78);
+}
+.attached {
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.attached button {
+  font-size: 12px;
+  background: var(--tint);
+  padding: 5px 10px;
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.suggestions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: clamp(22px, 3.2vh, 34px);
+  perspective: 1000px;
+}
+.suggestions button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3px;
+  border-radius: 18px;
+  text-align: left;
+  align-content: start;
+  padding: clamp(14px, 1.25vw, 20px);
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.22s,
+    border-color 0.22s,
+    box-shadow 0.22s;
+}
+.suggestions button:hover {
+  transform: translateY(-4px) rotateX(4deg);
+  box-shadow: 0 13px 27px -9px #43338a30;
+  border-color: #9990e58c;
+}
+.suggestions button > svg {
+  color: var(--muted);
+  align-self: start;
+  margin-top: 3px;
+}
+.suggestions b,
+.suggestions small {
+  grid-column: 1/-1;
+}
+.suggestions b {
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+}
+.suggestions small {
+  font-weight: 450;
+}
+.footnote {
+  text-align: center;
+  font-size: 11.5px;
+  padding: clamp(17px, 3.5vh, 42px) 0 15px;
+}
+.tutor dialog {
+  width: min(480px, 94vw);
+}
+.tutor dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.tutor dialog h3 {
+  margin: 0;
+}
+.doc,
+.doc label,
+.chat-row {
+  overflow-wrap: anywhere;
+  justify-content: flex-start;
+  text-align: left;
+}
+.doc input {
+  margin: 0;
+}
+.doc button {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.conversation .tutor-stage {
+  min-height: 0;
+  background: linear-gradient(180deg, var(--bg) 45%, var(--wash) 160%);
+}
+.feed {
+  position: relative;
+  flex: 1;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  padding: 0 14px 16px;
+}
+.turn {
+  padding: 26px 0 6px;
+  animation: appear 0.25s ease-out;
+}
+.question {
+  background: var(--tint);
+  color: var(--ink);
+  width: fit-content;
+  max-width: 85%;
+  padding: 13px 19px;
+  white-space: pre-wrap;
+  margin-left: auto;
+  border-radius: 19px 19px 4px 19px;
+  font-size: 15px;
+}
+.response {
+  align-items: start;
+  gap: 13px;
+  margin: 26px 0 12px;
+  line-height: 1.75;
+  font-size: 15px;
+}
+.response img {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: var(--wash);
+  padding: 2px 0;
+}
+.response > div {
+  flex: 1;
+  min-width: 0;
+}
+.response strong {
+  font-weight: 680;
+  font-size: 14px;
+}
+.answer {
+  margin: 6px 0 0;
+}
+.notice {
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--tint);
+  color: var(--accent);
+  padding: 5px 10px;
+  border-radius: 9px;
+  width: fit-content;
+  margin: 0 0 10px;
+}
+.copy {
+  font-size: 12px;
+}
+.pending {
+  color: var(--accent);
+  margin: 30px 0;
+}
+.spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.citations {
+  margin-top: 12px;
+  background: var(--card);
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  padding: 11px 16px;
+  font-size: 13px;
+}
+.citations blockquote {
+  margin: 12px 0;
+  border-left: 2px solid var(--accent);
+  padding-left: 10px;
+}
+.practice {
+  background: var(--card);
+  padding: 21px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  margin-top: 10px;
+}
+.practice button {
+  margin-top: 10px;
+  width: 100%;
+  text-align: left;
+  justify-content: start;
+}
+.practice button:disabled {
+  opacity: 1;
+}
+.practice .correct {
+  border-color: var(--good);
+  color: var(--good);
+}
+.practice .miss {
+  border-color: var(--bad);
+  color: var(--bad);
+}
+.practice > strong {
+  display: block;
+  margin-top: 14px;
+}
+.conversation .composer {
+  padding: 16px;
+}
+.welcome .tutor-stage {
+  background:
+    radial-gradient(ellipse at center, var(--wash) -70%, transparent 69%),
+    var(--bg);
+}
+.welcome .tutor-stage:before,
+.welcome .tutor-stage:after {
+  display: none;
+}
+.welcome .intro .companion {
+  width: clamp(145px, 25vh, 255px);
+  margin-bottom: 10px;
+}
+.welcome .intro h1 {
+  font-size: clamp(26px, 2.6vw, 40px);
+  line-height: 1.28;
+}
+.welcome .intro p {
+  font-size: 14px;
+  margin: 10px 0 28px;
+}
+.welcome .suggestions {
+  gap: 10px;
+  margin-top: 20px;
+}
+.welcome .suggestions button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 10px;
+  justify-content: center;
+  border-radius: 13px;
+}
+.welcome .suggestions button > svg,
+.welcome .suggestions small {
+  display: none;
+}
+.welcome .suggestions .tile {
+  width: 30px;
+  height: 30px;
+  margin: 0;
+}
+.welcome .suggestions b {
+  font-size: 13px;
+}
+.welcome .footnote {
+  padding: 19px 0;
+}
+.welcome .composer textarea {
+  min-height: 54px;
+}
+@media (max-width: 960px) {
+  .welcome .suggestions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.conversation textarea {
+  min-height: 40px;
+}
+.conversation .footnote {
+  padding: 11px 0;
+}
+.composer-wrap [role="alert"] {
+  margin: 8px 0;
+}
+@media (max-height: 760px) and (min-width: 851px) {
+  .intro .companion {
+    width: clamp(185px, 34vh, 250px);
+  }
+  .intro {
+    padding: 6px 0;
+  }
+  .intro h1 {
+    font-size: clamp(28px, 2.8vw, 39px);
+  }
+  .intro p {
+    margin: 8px 0 18px;
+  }
+  .composer {
+    padding: 15px;
+  }
+  .suggestions {
+    margin-top: 21px;
+  }
+  .suggestions button {
+    padding: 13px 15px;
+  }
+  .footnote {
+    padding: 16px 0;
+  }
+}
+@media (max-width: 1080px) {
+  .suggestions {
+    gap: 9px;
+  }
+  .suggestions small {
+    display: none;
+  }
+  .suggestions button {
+    padding: 13px 11px;
+  }
+  .suggestions b {
+    font-size: 13px;
+  }
+  .tutor-stage {
+    padding-inline: 22px;
+  }
+}
+@media (max-width: 850px) {
+  .tutor {
+    height: calc(100dvh - 62px);
+  }
+  .tutor-head {
+    height: 58px;
+    padding: 0 15px;
+  }
+  .tutor-head h2 {
+    font-size: 16px;
+  }
+  .tutor-head > div {
+    gap: 8px;
+  }
+  .new-chat {
+    padding: 7px 10px;
+  }
+  .tutor-head span {
+    display: none;
+  }
+  .intro h1 {
+    font-size: clamp(28px, 5.5vw, 36px);
+  }
+  .intro .companion {
+    width: min(30vh, 245px);
+  }
+  .intro p {
+    margin: 10px 0 21px;
+  }
+}
+@media (max-width: 640px) {
+  .suggestions {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 17px;
+  }
+  .suggestions button {
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    border-radius: 14px;
+    padding: 12px 9px;
+  }
+  .suggestions button > svg {
+    display: none;
+  }
+  .suggestions b {
+    font-size: 12px;
+  }
+  .suggestions .tile {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    margin: 0;
+    flex-shrink: 0;
+  }
+  .suggestions .tile svg {
+    width: 17px;
+  }
+  .composer {
+    padding: 13px;
+    border-radius: 19px;
+  }
+  .composer-tools {
+    gap: 6px;
+  }
+  .composer-tools button:not(.send) {
+    font-size: 12px;
+    padding: 8px 9px;
+    gap: 6px;
+  }
+  .composer-tools span {
+    display: none;
+  }
+  .composer-tools .send {
+    width: 37px;
+    height: 37px;
+  }
+  .tutor-stage {
+    padding-inline: 15px;
+  }
+  .feed {
+    padding-inline: 0;
+  }
+  .response {
+    gap: 7px;
+    font-size: 14px;
+  }
+  .response img {
+    width: 29px;
+    height: 29px;
+  }
+  .footnote {
+    font-size: 10px;
+    padding: 14px 6px;
+  }
+  .intro p {
+    max-width: 340px;
+    font-size: 13px;
+  }
+  .composer textarea {
+    font-size: 16px;
+  }
+  .composer textarea::placeholder {
+    font-size: 14px;
+  }
+  .conversation .composer {
+    padding: 10px;
+  }
+  .conversation .footnote {
+    display: none;
+  }
+  .conversation .composer-wrap {
+    padding-bottom: 11px;
+  }
+  .practice {
+    padding: 11px;
+  }
+}
+
+.tutor .response {
+  align-items: flex-start;
+}
+.tutor .intro {
+  gap: 0;
+}
+.followups {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.followups button {
+  font-size: 12px;
+  padding: 7px 12px;
+  color: var(--accent);
+  background: var(--glass);
+  border-radius: 20px;
+}

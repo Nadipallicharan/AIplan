@@ -1,0 +1,344 @@
+.app[data-palette="Aurora"] {
+  --accent: #147669;
+  --wash: #cff7ed;
+  --tint: #e1f7f0;
+  --ice: #e7f7ff;
+  --bg: #f4faf9;
+}
+.app.dark[data-palette="Aurora"] {
+  --accent: #5fecd2;
+  --wash: #163d48;
+  --tint: #18383b;
+  --ice: #173141;
+  --bg: #0b1b21;
+  --card: #10262e;
+  --line: #24444a;
+}
+.app[data-palette="Ocean"] {
+  --accent: #006db2;
+  --wash: #cbe9ff;
+  --tint: #e0f0ff;
+  --bg: #f2f9ff;
+}
+.app.dark[data-palette="Ocean"] {
+  --accent: #77ccff;
+  --wash: #123f66;
+  --tint: #123553;
+  --bg: #071626;
+  --card: #10263b;
+  --line: #22425f;
+}
+.app[data-palette="Minimal"] {
+  --accent: #313643;
+  --tint: #eee;
+  --bg: #fafafa;
+  --wash: #eee;
+  --rose: #eee;
+  --ice: #fafafa;
+  --shadow: none;
+}
+.app.dark[data-palette="Minimal"] {
+  --bg: #111;
+  --card: #191919;
+  --accent: #eee;
+  --line: #333;
+  --tint: #333;
+  --wash: #222;
+  --rose: #111;
+  --ice: #222;
+}
+.app[data-palette="Cyberpunk"] {
+  --bg: #fff7fd;
+  --wash: #ead9ff;
+  --rose: #ffe2f8;
+  --accent: #aa167f;
+  --tint: #ffe3fb;
+}
+.app.dark[data-palette="Cyberpunk"] {
+  --bg: #130b23;
+  --card: #211335;
+  --tint: #402245;
+  --accent: #ff97e4;
+  --wash: #441c57;
+  --ice: #123853;
+  --rose: #460b43;
+  --line: #482257;
+}
+.app[data-palette="OLED"] {
+  --bg: #f2f2f2;
+  --accent: #333;
+  --tint: #eaeaea;
+  --wash: #ddd;
+  --ice: white;
+  --rose: white;
+}
+.app.dark[data-palette="OLED"] {
+  --bg: black;
+  --card: #050505;
+  --ink: white;
+  --line: #222;
+  --tint: #191919;
+  --wash: #121212;
+  --accent: #ddd;
+  --ice: #151515;
+  --rose: black;
+  --glass: #000d;
+}
+.app[data-palette]:not([data-palette="Midnight"])
+  :is(.primary, .send, .new-chat, .brand > i, .lab-tabs a[aria-current]) {
+  background: linear-gradient(
+    125deg,
+    color-mix(in srgb, var(--accent) 90%, #fff),
+    var(--accent)
+  );
+  border-color: var(--accent);
+  box-shadow: none;
+}
+.app.dark[data-palette]:not([data-palette="Midnight"])
+  :is(.primary, .send, .new-chat, .brand > i, .lab-tabs a[aria-current]) {
+  color: #121222;
+}
+.customize,
+.widget-controls,
+.widget-controls label,
+.answer-tools,
+.saved-thread {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.customize {
+  justify-content: flex-end;
+}
+.customize a {
+  margin-right: auto;
+  color: var(--accent);
+  font-weight: 650;
+}
+.customize select {
+  width: auto;
+  font-size: 13px;
+}
+.customize details[open] {
+  width: 100%;
+  padding: 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.widget-controls {
+  padding: 9px 0;
+  cursor: grab;
+  border-bottom: 1px solid var(--line);
+}
+.widget-controls button,
+.answer-tools button,
+.saved-thread button {
+  font-size: 12px;
+  padding: 6px 9px;
+  border-radius: 9px;
+}
+.widget-controls label {
+  margin: 0 auto 0 0;
+}
+.widget-controls input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--accent);
+}
+.widget-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.widget-grid .wide {
+  grid-column: 1/-1;
+}
+.widget-grid section {
+  height: 100%;
+}
+.widget-grid > div {
+  min-width: 0;
+}
+.widget-controls [aria-pressed="true"],
+.saved-thread [aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--tint);
+}
+.answer-tools {
+  margin: 6px 0 18px;
+  gap: 5px;
+}
+.answer-tools button {
+  color: var(--muted);
+  background: transparent;
+}
+.saved-thread {
+  margin: 12px 0;
+  flex-wrap: nowrap;
+}
+.saved-thread button:first-child {
+  flex: 1;
+  overflow-wrap: anywhere;
+  justify-content: flex-start;
+  text-align: left;
+}
+.offline {
+  max-width: 760px;
+  margin: auto;
+  padding: 10vh 20px;
+}
+.offline details {
+  margin: 12px 0;
+}
+.extra-nav summary,
+.reply-menu summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 10px 12px;
+}
+.extra-nav {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+}
+.extra-nav[open] summary,
+.reply-menu summary:hover {
+  color: var(--accent);
+}
+.reply-menu summary {
+  padding: 5px 0;
+  font-size: 12px;
+}
+.reply-menu {
+  margin: 6px 0 10px;
+}
+@media (min-width: 851px) {
+  aside.compact .extra-nav summary {
+    font-size: 0;
+    text-align: center;
+  }
+  aside.compact .extra-nav summary:after {
+    content: "•••";
+    font-size: 16px;
+  }
+}
+.app .page-hero {
+  min-height: 0;
+  padding: 22px 26px;
+  background: var(--card);
+}
+.app .page-hero:before,
+.app .page-hero .sculpture {
+  display: none;
+}
+.app .page-hero h2 {
+  font-size: 20px;
+}
+.app .page-hero p {
+  font-size: 14px;
+  margin: 6px 0 14px;
+}
+.app .page-hero .row-actions {
+  gap: 12px;
+}
+.app .hero .next-study {
+  font-size: 15px;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+.app .hero .start-study {
+  background: var(--accent);
+  color: var(--card);
+  border-radius: 12px;
+  padding: 11px 16px;
+  font-size: 14px;
+  margin-right: 16px;
+}
+.app .hero .companion {
+  max-width: 32%;
+  flex-shrink: 0;
+}
+.app .widget-grid .session a {
+  margin-left: auto;
+  font-weight: 650;
+  color: var(--accent);
+}
+@media (max-width: 1030px) {
+  .widget-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .composer-tools button[aria-label="Tutor preferences"] {
+    font-size: 0 !important;
+    gap: 0 !important;
+  }
+  .composer-tools button[aria-label="Tutor preferences"] svg:last-child {
+    display: none;
+  }
+  .app .composer-tools {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .app .composer-tools button:not(.send) {
+    padding: 8px;
+  }
+  .customize select {
+    max-width: 118px;
+  }
+}
+@media print {
+  aside,
+  .mobile,
+  .theme,
+  .composer,
+  .answer-tools,
+  .tutor-head,
+  .lab-tabs,
+  .actions,
+  .studio button,
+  .customize,
+  .page-title,
+  dialog,
+  button {
+    display: none !important;
+  }
+  .app,
+  .shell,
+  .app main.content,
+  .tutor-stage,
+  .feed,
+  .source-text,
+  .studio,
+  .lab-grid {
+    background: white !important;
+    color: black !important;
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .app {
+    --ink: black;
+    --card: white;
+    --muted: #333;
+    --bg: white;
+    --tint: #f6f6f6;
+    --accent: black;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app *,
+  .app *:before,
+  .app *:after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

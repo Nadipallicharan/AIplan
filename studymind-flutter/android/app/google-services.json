@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "49031307879",
+    "project_id": "ai-study-planner-9286e",
+    "storage_bucket": "ai-study-planner-9286e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49031307879:android:e213089455d1d0c72ceac2",
+        "android_client_info": {
+          "package_name": "com.aistudy.planner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "49031307879-38pli5c2cpqt5ea1adp7rjloctqg1mqr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudy.planner",
+            "certificate_hash": "9c0aeb222a67cddeb6470d5ea0f85d0cf46ec6b5"
+          }
+        },
+        {
+          "client_id": "49031307879-3g1jloppqgch4n59p7gllhgj91ifoo9g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP6R4uXBp303CsJZDpCHab30dawqOh7Z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "49031307879-3g1jloppqgch4n59p7gllhgj91ifoo9g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+*.env.local
+*serviceAccount*.json
+*firebase-adminsdk*.json
+credentials.json
+
+# Runtime artifacts & indexes
+data/faiss_indexes/
+data/uploads/
+data/tmp/
+models/*.joblib
+models/*.json
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

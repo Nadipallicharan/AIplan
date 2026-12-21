@@ -1,0 +1,57 @@
+.paper-pages {
+  min-width: 0;
+  display: grid;
+  gap: 10px;
+  grid-column: 1/-1;
+}
+.paper-pages .drop {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.paper-pages input {
+  max-width: 100%;
+  min-width: 0;
+}
+.paper-page {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+.paper-page span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.paper-page img {
+  width: 43px;
+  height: 55px;
+  object-fit: contain;
+  border-radius: 5px;
+  background: var(--tint);
+}
+.paper-page button {
+  padding: 8px;
+}
+.paper-priority {
+  display: grid;
+  gap: 8px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.paper-priority:first-of-type {
+  padding: 18px;
+  background: var(--tint);
+  border-radius: 14px;
+}
+.paper-priority progress {
+  width: 100%;
+}
+.paper-priority a {
+  color: var(--accent);
+  font-weight: 650;
+}

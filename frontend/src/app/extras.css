@@ -1,0 +1,428 @@
+.app .focus-lock[open] {
+  display: grid;
+  place-items: center;
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  max-width: none;
+  min-height: 100dvh;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  text-align: center;
+  color: white;
+  background: radial-gradient(
+    ellipse at 50% 40%,
+    #34286a,
+    #11162b 66%,
+    #080d1d
+  );
+}
+.focus-lock::backdrop {
+  background: #090f1c;
+}
+body:has(.focus-lock[open]) {
+  overflow: hidden;
+}
+.focus-lock > div {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  width: min(550px, 94%);
+}
+.focus-lock progress {
+  max-width: 320px;
+}
+.focus-lock small,
+.focus-lock p {
+  color: #c4c6ed;
+  letter-spacing: 0.04em;
+}
+.focus-lock strong {
+  font: 750 clamp(54px, 10vw, 110px)/1.15 Jakarta;
+  letter-spacing: -0.055em;
+  font-variant-numeric: tabular-nums;
+}
+.focus-lock .exit-lock {
+  color: #c4c6ed;
+  background: none;
+  border: 0;
+  margin-top: 20px;
+}
+.app .today-plan {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  flex-wrap: wrap;
+  background: linear-gradient(117deg, var(--card), var(--wash) 84%, var(--ice));
+  padding: clamp(20px, 3vw, 38px);
+}
+.today-plan > div:first-child {
+  flex: 1;
+  min-width: min(270px, 100%);
+}
+.today-plan small,
+.tagline {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.today-plan h2 {
+  margin: 10px 0;
+}
+.today-plan .row-actions {
+  margin-top: 18px;
+}
+.today-plan a,
+.app .studio .action-link,
+.map-info a,
+.folio a,
+.network a {
+  font-weight: 650;
+  color: var(--accent);
+}
+.today-plan .start-lesson {
+  background: #6044da;
+  color: white;
+  border-radius: 12px;
+  padding: 11px 16px;
+}
+.today-tally {
+  width: min(190px, 100%);
+  padding: 17px 20px;
+  border-radius: 18px;
+  background: var(--glass);
+}
+.today-tally strong {
+  font: 750 26px Jakarta;
+}
+.today-tally progress {
+  margin: 12px 0;
+  height: 7px;
+}
+.app .mini-tags,
+.app .toolstrip {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-block: 12px;
+}
+.app .mini-tags span,
+.app .toolstrip button[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--tint);
+  font-weight: 650;
+}
+.mini-tags span {
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+.app .toolstrip button {
+  font-size: 12px;
+  padding: 8px 12px;
+}
+.app .toolstrip :is(input, select) {
+  width: auto;
+  max-width: 100%;
+  min-width: 0;
+  flex: 1 1 140px;
+}
+.app .panel-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 14px 0;
+}
+.app .panel-duo > article,
+.app .project-card,
+.app .prompt-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px;
+  background: var(--card);
+}
+.app .daily-choice {
+  display: grid;
+  gap: 8px;
+  justify-content: stretch;
+  text-align: left;
+  padding: 18px;
+  font-size: 15px;
+}
+.app .daily-choice[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+.app .daily-choice small {
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.app .map-canvas {
+  height: clamp(365px, 57vh, 640px);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.app .map-canvas .react-flow__node-default {
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 14px;
+  border-radius: 14px;
+  width: 184px;
+  font-weight: 650;
+  white-space: normal;
+  box-shadow: var(--shadow);
+}
+.map-canvas .react-flow__edge-text {
+  font-size: 11px;
+  fill: var(--ink);
+}
+.map-canvas .react-flow__edge-textbg {
+  fill: var(--card);
+}
+.map-info {
+  margin-block: 16px;
+}
+.map-info p,
+.folio p,
+.network p {
+  margin-block: 5px;
+}
+.app .call-stage {
+  background: #101423;
+  color: #fff;
+  padding: 18px;
+  overflow: hidden;
+}
+.call-stage small,
+.call-stage p {
+  color: #bcc3df;
+}
+.app .call-stage .videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+  gap: 10px;
+  max-height: 68dvh;
+  overflow: auto;
+}
+.call-stage figure {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 195px;
+  background: linear-gradient(145deg, #2e3651, #202539);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.call-stage figure:only-child {
+  min-height: 310px;
+}
+.call-stage figure strong {
+  display: grid;
+  place-items: center;
+  background: #6851d8;
+  border-radius: 50%;
+  width: 76px;
+  height: 76px;
+  font-size: 26px;
+}
+.call-stage figure figcaption {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  background: #080d1bc9;
+  border-radius: 7px;
+  padding: 5px 9px;
+  font-size: 12px;
+}
+.app .call-stage video {
+  width: 100%;
+  max-height: 60dvh;
+  object-fit: contain;
+}
+.call-stage .actions {
+  justify-content: center;
+}
+.call-stage:fullscreen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: auto;
+}
+.call-stage button {
+  background: #2b344c;
+  color: #fff;
+  border-color: #3d465e;
+}
+.call-stage button.leave {
+  background: #c1394f;
+}
+.network header,
+.folio header {
+  gap: 14px;
+  justify-content: flex-start;
+}
+.network .portrait,
+.folio .portrait {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 17px;
+  background: linear-gradient(135deg, #8b74ff, #4532ac);
+  color: white;
+  font-size: 21px;
+  font-weight: 700;
+}
+.folio > header {
+  padding: 20px;
+  border-radius: 15px;
+  background: linear-gradient(125deg, var(--wash), var(--ice));
+}
+.network .messages {
+  display: flex;
+  flex-direction: column;
+  max-height: 355px;
+  gap: 8px;
+  overflow: auto;
+}
+.messages article {
+  background: var(--bg);
+  border-radius: 14px;
+  padding: 12px 16px;
+  align-self: flex-start;
+  max-width: 84%;
+  white-space: pre-wrap;
+}
+.messages article.mine {
+  background: var(--tint);
+  align-self: flex-end;
+}
+@media (max-width: 740px) {
+  .app .panel-duo {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .app .today-tally {
+    width: 100%;
+  }
+  .app .call-stage {
+    padding: 12px;
+  }
+}
+
+.call-stage .lobby,
+.meeting-grid {
+  display: flex;
+  gap: 18px;
+  align-items: stretch;
+  margin-block: 18px;
+  flex-wrap: wrap;
+}
+.call-stage .lobby > div,
+.meeting-grid .videos {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+.call-stage .lobby > div {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 14px;
+  padding: 20px;
+}
+.call-stage .lobby > div:first-child {
+  background: radial-gradient(ellipse at top, #343a63, #181e32);
+  border-radius: 18px;
+  min-height: 245px;
+  justify-items: center;
+}
+.call-stage .lobby video {
+  max-height: 330px;
+  transform: scaleX(-1);
+  border-radius: 14px;
+}
+.call-stage .lobby label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: white;
+}
+.call-stage .lobby input {
+  width: 18px;
+}
+.call-stage .meeting-panel {
+  flex: 1 1 250px;
+  min-width: 0;
+  background: #1b2236;
+  border: 1px solid #37415d;
+  border-radius: 15px;
+  padding: 14px;
+  max-height: 58dvh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.meeting-panel h3 {
+  margin-block: 10px 18px;
+}
+.meeting-panel .study-row {
+  background: #242e47;
+  color: white;
+  border-color: #364063;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 7px 0;
+}
+.meeting-panel .scroll-list {
+  max-height: 34dvh;
+}
+.meeting-panel .actions {
+  clear: both;
+}
+.meeting-panel .actions button {
+  font-size: 1.6rem;
+}
+.call-stage .reaction {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-size: 2rem;
+}
+.call-stage strong + video {
+  display: none;
+}
+.call-stage .meeting-controls {
+  padding: 14px 0;
+  gap: 9px;
+  border-top: 1px solid #323b50;
+}
+.call-stage .meeting-controls button {
+  flex-direction: column;
+  min-width: 68px;
+  font-size: 12px;
+  border-radius: 14px;
+  padding: 10px;
+}
+.meeting-controls svg {
+  height: 19px;
+}
+.call-stage .meeting-controls .primary {
+  background: #6146d5;
+}
+.call-stage:fullscreen .meeting-grid {
+  flex: 1;
+  min-height: 260px;
+  overflow: auto;
+}
+.call-stage:fullscreen .meeting-grid .videos {
+  max-height: 100%;
+}
+.call-stage:fullscreen .meeting-grid .videos figure {
+  min-height: 180px;
+}

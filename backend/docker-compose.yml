@@ -1,0 +1,25 @@
+services:
+  api:
+    build: .
+    container_name: studymind-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    restart: unless-stopped
+
+  worker:
+    build: .
+    container_name: studymind-worker
+    command: ["python", "-m", "app.workers.runner"]
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    depends_on:
+      - api
+    restart: unless-stopped

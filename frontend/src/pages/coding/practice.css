@@ -1,0 +1,266 @@
+.practice,
+.solution {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.practice-nav,
+.practice-goal,
+.practice header,
+.practice-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.practice-nav button[aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.practice-nav button:last-child {
+  margin-left: auto;
+}
+.practice .practice-hero {
+  background:
+    radial-gradient(ellipse at top right, var(--tint), transparent 68%),
+    var(--card);
+}
+.practice-hero h2 {
+  margin: 5px 0;
+}
+.practice-hero progress {
+  display: block;
+  width: 135px;
+  margin-top: 7px;
+}
+.practice-hero small,
+.problem-row small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.practice .practice-goal {
+  margin: 18px 0 10px;
+}
+.practice-goal input {
+  flex: 1 1 260px;
+}
+.daily-pair,
+.solve-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.daily-pair {
+  margin-top: 16px;
+}
+.practice .daily-pair button {
+  display: grid;
+  gap: 5px;
+  text-align: left;
+  justify-items: start;
+  justify-content: start;
+  background: var(--card);
+  padding: 16px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.practice .daily-pair button:hover {
+  border-color: var(--accent);
+}
+.practice .practice-filters {
+  margin: 17px 0 9px;
+}
+.practice-filters input {
+  flex: 2 1 185px;
+}
+.practice-filters select {
+  flex: 1 1 132px;
+  width: auto;
+}
+.problem-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 90px 130px 40px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 6px 0;
+  gap: 8px;
+}
+.practice .problem-name {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 18px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  padding: 10px 4px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.problem-name span {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.problem-name small {
+  margin-top: 5px;
+}
+.practice .problem-name:hover {
+  color: var(--accent);
+}
+.difficulty {
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 7px;
+  padding: 4px 9px;
+  width: max-content;
+}
+.difficulty.Easy {
+  background: #d4f8eb;
+  color: #11614a;
+}
+.difficulty.Medium {
+  background: #fff0ce;
+  color: #855007;
+}
+.difficulty.Hard {
+  background: #ffe1e6;
+  color: #9b2743;
+}
+.solve-layout {
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.4fr);
+  align-items: start;
+}
+.solve-layout .statement {
+  position: sticky;
+  top: 15px;
+  max-height: calc(100dvh - 30px);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.statement h2,
+.statement h4 {
+  margin-block: 14px 6px;
+}
+.statement details,
+.case-results {
+  margin: 16px 0;
+}
+.practice .solution section {
+  min-width: 0;
+  padding: 16px;
+}
+.practice .solution header select {
+  width: auto;
+}
+.practice .solution pre,
+.case-results {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.practice .round {
+  background: var(--tint);
+}
+.practice .round .actions {
+  margin-top: 10px;
+}
+@media (max-width: 1110px) {
+  .solve-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .solve-layout .statement {
+    position: static;
+    max-height: none;
+  }
+}
+@media (max-width: 750px) {
+  .problem-row {
+    grid-template-columns: minmax(0, 1fr) auto 34px;
+  }
+  .problem-row > small {
+    grid-column: 1/3;
+    grid-row: 2;
+    padding-left: 35px;
+  }
+  .daily-pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .practice-nav button:last-child {
+    margin: 0;
+  }
+  .practice .problem-name {
+    gap: 8px;
+  }
+  .practice-filters select {
+    min-width: 0;
+  }
+  .practice .solution section {
+    padding: 10px;
+  }
+}
+.practice .recommended-code {
+  width: 100%;
+  background: var(--tint);
+  color: var(--accent);
+  margin-bottom: 12px;
+  justify-content: flex-start;
+  white-space: normal;
+  text-align: left;
+}
+
+.sheet-unit {
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.sheet-unit summary {
+  cursor: pointer;
+  padding: 16px;
+  background: var(--tint);
+  font-size: 14px;
+}
+.sheet-unit summary span {
+  float: right;
+  font-size: 12px;
+  color: var(--muted);
+}
+.sheet-unit summary progress {
+  display: block;
+  width: 100%;
+  height: 5px;
+  margin-top: 12px;
+  accent-color: #12ac76;
+}
+.sheet-unit .problem-row {
+  padding: 6px 12px;
+}
+.problem-row[data-solved="true"] {
+  background: rgba(16, 185, 129, 0.12);
+  box-shadow: inset 4px 0 #10b981;
+}
+.problem-row[data-solved="true"] :is(.problem-name, .problem-name span, small),
+.practice .accepted-code {
+  color: light-dark(#047448, #63eab1);
+}
+.practice .priority-label {
+  color: var(--accent);
+}
+.practice .coach-answer {
+  border-left: 3px solid var(--accent);
+  padding: 12px 16px;
+  overflow-wrap: anywhere;
+  background: var(--tint);
+}
+.practice .coach-answer pre {
+  overflow: auto;
+}
+@media (max-width: 560px) {
+  .sheet-unit summary span {
+    float: none;
+    display: block;
+    margin-top: 5px;
+  }
+}

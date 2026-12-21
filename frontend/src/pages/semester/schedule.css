@@ -1,0 +1,110 @@
+.planner-bar,
+.weekly-summary,
+.agenda-row,
+.switcher {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.planner-bar,
+.weekly-summary {
+  justify-content: space-between;
+}
+.planner-bar h2 {
+  font-size: 23px;
+  margin-bottom: 4px;
+}
+.week-plan button {
+  font-size: 13px;
+  padding: 8px 12px;
+}
+.switcher {
+  padding: 4px;
+  gap: 3px;
+  background: var(--bg);
+  border-radius: 13px;
+}
+.switcher button {
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+}
+.switcher button[aria-pressed="true"] {
+  background: var(--card);
+  box-shadow: var(--shadow);
+  color: var(--accent);
+  border-color: var(--line);
+}
+.weekly-summary {
+  padding: 22px 0 16px;
+}
+.weekly-summary h3 {
+  margin: 0 0 6px;
+}
+.weekly-summary progress {
+  width: min(100%, 178px);
+}
+.day-block h4 {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--bg);
+  font-weight: 650;
+  color: var(--muted);
+  font-size: 13px;
+}
+.agenda-row {
+  padding: 18px 12px;
+  gap: 22px;
+}
+.agenda-row + .agenda-row {
+  border-top: 1px solid var(--line);
+}
+.agenda-row > div:first-child {
+  min-width: 62px;
+  font-variant-numeric: tabular-nums;
+}
+.agenda-row > div:nth-child(2) {
+  flex: 1;
+  min-width: 140px;
+  border-left: 3px solid var(--accent);
+  padding-left: 15px;
+}
+.agenda-row small {
+  margin: 2px 0;
+  text-transform: capitalize;
+}
+.agenda-row a {
+  padding-right: 8px;
+}
+.agenda-row span {
+  color: var(--good);
+  font-weight: 650;
+}
+.week-plan .fc {
+  margin: 18px 0;
+}
+.week-plan .fc .fc-event-title {
+  color: white;
+}
+.week-plan .fc .fc-daygrid-day-number {
+  color: var(--ink);
+  font-size: 13px;
+}
+.week-plan .fc .fc-toolbar-title {
+  font-size: 18px;
+}
+@media (max-width: 680px) {
+  .agenda-row {
+    padding: 16px 2px;
+    gap: 14px;
+  }
+  .agenda-row .row-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .week-plan .fc-header-toolbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

@@ -1,0 +1,62 @@
+Waiting for another flutter command to release the startup lock...
+Recreating project studymind-flutter...
+  studymind-flutter\.gitignore (created)
+  studymind-flutter\.idea\libraries\Dart_SDK.xml (created)
+  studymind-flutter\.idea\libraries\KotlinJavaRuntime.xml (created)
+  studymind-flutter\.idea\modules.xml (created)
+  studymind-flutter\.idea\runConfigurations\main_dart.xml (created)
+  studymind-flutter\.idea\workspace.xml (created)
+  studymind-flutter\analysis_options.yaml (created)
+  studymind-flutter\android\app\build.gradle.kts (created)
+  studymind-flutter\android\app\src\main\kotlin\com\aistudy\planner\MainActivity.kt (created)
+  studymind-flutter\android\build.gradle.kts (created)
+  studymind-flutter\android\planner_android.iml (created)
+  studymind-flutter\android\.gitignore (created)
+  studymind-flutter\android\app\src\debug\AndroidManifest.xml (created)
+  studymind-flutter\android\app\src\main\AndroidManifest.xml (created)
+  studymind-flutter\android\app\src\main\res\drawable\launch_background.xml (created)
+  studymind-flutter\android\app\src\main\res\drawable-v21\launch_background.xml (created)
+  studymind-flutter\android\app\src\main\res\mipmap-hdpi\ic_launcher.png (created)
+  studymind-flutter\android\app\src\main\res\mipmap-mdpi\ic_launcher.png (created)
+  studymind-flutter\android\app\src\main\res\mipmap-xhdpi\ic_launcher.png (created)
+  studymind-flutter\android\app\src\main\res\mipmap-xxhdpi\ic_launcher.png (created)
+  studymind-flutter\android\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png (created)
+  studymind-flutter\android\app\src\main\res\values\styles.xml (created)
+  studymind-flutter\android\app\src\main\res\values-night\styles.xml (created)
+  studymind-flutter\android\app\src\profile\AndroidManifest.xml (created)
+  studymind-flutter\android\gradle\wrapper\gradle-wrapper.properties (created)
+  studymind-flutter\android\gradle.properties (created)
+  studymind-flutter\android\settings.gradle.kts (created)
+  studymind-flutter\lib\main.dart (created)
+  studymind-flutter\planner.iml (created)
+  studymind-flutter\pubspec.yaml (created)
+  studymind-flutter\README.md (created)
+  studymind-flutter\test\widget_test.dart (created)
+Wrote 35 files.
+
+All done!
+You can find general documentation for Flutter at: https://docs.flutter.dev/
+Detailed API documentation is available at: https://api.flutter.dev/
+If you prefer video documentation, consider: https://www.youtube.com/c/flutterdev
+
+In order to run your application, type:
+
+  $ cd studymind-flutter
+  $ flutter run
+
+Your application code is in studymind-flutter\lib\main.dart.
+
+The Flutter CLI developer tool uses Google Analytics to report usage and diagnostic
+data along with package dependencies, and crash reporting to send basic crash
+reports. This data is used to help improve the Dart platform, Flutter framework,
+and related tools.
+
+Telemetry is not sent on the very first run. To disable reporting of telemetry,
+run this terminal command:
+
+    flutter --disable-analytics
+
+If you opt out of telemetry, an opt-out event will be sent, and then no further
+information will be sent. This data is collected in accordance with the Google
+Privacy Policy (https://policies.google.com/privacy).
+

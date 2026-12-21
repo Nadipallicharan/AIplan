@@ -1,0 +1,126 @@
+.lesson-home,
+.guided {
+  display: grid;
+  gap: 1.3rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.lesson-home header,
+.lesson-steps,
+.studio .lesson-start form {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.lesson-home header {
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.studio .lesson-start {
+  padding: clamp(22px, 5vw, 68px);
+  background:
+    radial-gradient(ellipse at top right, var(--tint), transparent 75%),
+    var(--card);
+}
+.lesson-home small {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+}
+.lesson-start h2 {
+  font-size: clamp(1.8rem, 3.6vw, 3.4rem);
+  letter-spacing: -0.05em;
+  margin: 0.7rem 0;
+}
+.lesson-start p {
+  max-width: 54ch;
+  line-height: 1.65;
+}
+.studio .lesson-start form {
+  margin: 1.65rem 0 1rem;
+}
+.lesson-start input {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+.lesson-start form > * {
+  min-height: 50px;
+}
+.guided {
+  margin-top: 1rem;
+  max-width: 78ch;
+  margin-inline: auto;
+}
+.guided > button {
+  justify-self: start;
+}
+.lesson-steps a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 0.5rem;
+}
+.lesson-steps button[aria-pressed="true"] {
+  background: var(--tint);
+  color: var(--accent);
+}
+.guided textarea {
+  width: 100%;
+  margin: 0.75rem 0;
+}
+.guided form {
+  display: grid;
+  gap: 1rem;
+}
+.lesson-home .row-actions button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.voice-coach {
+  display: grid;
+  gap: 13px;
+  min-width: 0;
+}
+.voice-coach .row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.voice-coach .row-actions select {
+  width: auto;
+  max-width: 100%;
+}
+.voice-coach .audio-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.voice-coach .audio-toggle input {
+  width: 17px;
+  height: 17px;
+}
+.voice-coach small {
+  color: var(--muted);
+  letter-spacing: normal;
+  font-size: 0.83rem;
+  font-weight: 450;
+  line-height: 1.5;
+}
+.voice-coach .listening {
+  color: var(--accent);
+}
+.voice-reply {
+  padding: 18px;
+  background: var(--tint);
+  border-radius: 14px;
+}
+.voice-coach textarea {
+  width: 100%;
+  margin-top: 8px;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "StudyMind AI",
+  "short_name": "StudyMind",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#6044da",
+  "background_color": "#101221",
+  "icons": [
+    {
+      "src": "/studymind.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
