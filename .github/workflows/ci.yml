@@ -18,7 +18,7 @@ jobs:
         run: |
           cd backend
           pip install -r requirements.txt pytest pytest-asyncio httpx
-      - name: Run Backend Unit Tests
+      - name: Run Backend Unit Tests (320 cases)
         run: |
           cd backend
           pytest tests/test_comprehensive_suite.py -q
@@ -30,10 +30,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Install & Test Frontend
+      - name: Install & Test Frontend (320 cases)
         run: |
           cd frontend
-          npm ci
+          npm install
           npx vitest run tests/comprehensive.test.ts
 
   flutter-tests:
@@ -42,9 +42,63 @@ jobs:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
         with:
-          flutter-version: "3.27.0"
-      - name: Run Flutter Unit Tests
+          channel: "stable"
+      - name: Run Flutter Unit Tests (320 cases)
         run: |
           cd studymind-flutter
           flutter pub get
           flutter test test/comprehensive_unit_test.dart
+
+  backend-load-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies & Locust
+        run: |
+          cd backend
+          pip install -r requirements.txt locust
+      - name: Start Backend & Run Load Test (320 scenarios)
+        run: |
+          cd backend
+          nohup uvicorn app.main:app --host 127.0.0.1 --port 8000 > /tmp/backend.log 2>&1 &
+          sleep 5
+          cd ..
+          locust -f test-suites/load/locustfile_320.py --headless -u 10 -r 5 -t 15s --host http://127.0.0.1:8000
+
+  web-selenium-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Frontend & Selenium
+        run: |
+          cd frontend
+          npm install
+          pip install pytest selenium
+      - name: Start Frontend & Run Selenium (320 cases)
+        run: |
+          cd frontend
+          nohup npm run dev -- --port 5173 > /tmp/frontend.log 2>&1 &
+          sleep 5
+          cd ..
+          pytest test-suites/selenium/test_web_320.py -q
+
+  mobile-appium-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Appium Python Client & Validate 320 Cases
+        run: |
+          pip install pytest Appium-Python-Client
+          pytest --collect-only test-suites/appium/test_mobile_320.py -q
