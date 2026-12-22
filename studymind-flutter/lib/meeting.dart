@@ -14,7 +14,7 @@ class _Compare extends State<ComparePapers> {
     '/studio/materials',
     (v) => box([
       heading('Compare past papers'),
-      const Text('Select two to five analyzed papers for the same subject.'),
+      subtitleText(c, 'Select two to five analyzed papers for the same subject.'),
       for (final x in rows(v['items']).where((e) => e['kind'] == 'paper'))
         CheckboxListTile(
           title: Text(x['name']),
@@ -131,6 +131,333 @@ class _Map extends State<MapView> {
   }
 }
 
+class PartnersView extends ConsumerWidget {
+  const PartnersView({super.key});
+
+  Future<void> _editProfile(BuildContext c, WidgetRef ref, [J? existing]) async {
+    final saved = await action(
+      c,
+      existing == null ? 'Create partner profile' : 'Edit partner profile',
+      'post /partners/profile',
+      existing ?? {},
+    );
+    if (saved != null && c.mounted) {
+      ref.invalidate(dataProvider('/studio/connections'));
+      ref.invalidate(dataProvider('/partners/recommendations'));
+      toast(c, 'Partner profile saved!');
+    }
+  }
+
+  @override
+  Widget build(BuildContext c, WidgetRef ref) {
+    final cs = Theme.of(c).colorScheme;
+    return Data('/studio/connections', (v) {
+      final profile = v is Map && v['profile'] is J ? v['profile'] as J : null;
+      final conns = v is Map ? rows(v['items']) : <J>[];
+      return stack([
+        // 1. My Study Partner Profile
+        box([
+          sectionHeader(
+            c,
+            'Study partner profile',
+            icon: Icons.handshake_outlined,
+            color: const Color(0xffea580c),
+            trailing: profile != null
+                ? TextButton(
+                    onPressed: () => _editProfile(c, ref, profile),
+                    child: const Text('Edit'),
+                  )
+                : null,
+          ),
+          if (profile == null) ...[
+            subtitleText(
+              c,
+              'Create your learning profile with subjects, goals, and study times to get matched with compatible peers.',
+            ),
+            button(
+              'Create partner profile',
+              () => _editProfile(c, ref),
+              true,
+              Icons.person_add_outlined,
+            ),
+          ] else ...[
+            Row(
+              spacing: 10,
+              children: [
+                CircleAvatar(
+                  radius: 20,
+                  backgroundColor: cs.primaryContainer,
+                  child: Text(
+                    '${profile['display_name'] ?? 'S'}'
+                        .trim()
+                        .substring(0, 1)
+                        .toUpperCase(),
+                    style: TextStyle(
+                      fontWeight: FontWeight.w800,
+                      color: cs.primary,
+                    ),
+                  ),
+                ),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      heading('${profile['display_name'] ?? 'Student'}', 15.5),
+                      subtitleText(
+                        c,
+                        '${profile['preferred_language'] ?? 'English'} · ${label('${profile['learning_style'] ?? 'mixed'}')}',
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+            if (profile['subjects'] is List &&
+                (profile['subjects'] as List).isNotEmpty)
+              wrap([
+                for (final s in profile['subjects'] as List)
+                  pillBadge('$s', violet),
+              ]),
+          ],
+        ]),
+
+        // 2. Connections (Incoming / Outgoing / Accepted)
+        box([
+          sectionHeader(
+            c,
+            'Connections',
+            icon: Icons.people_outline_rounded,
+            color: sky,
+            badge: '${conns.length}',
+          ),
+          if (conns.isEmpty)
+            subtitleText(c, 'No invitations or accepted partners yet.')
+          else
+            for (final x in conns)
+              Builder(
+                builder: (_) {
+                  final p = x['partner'] is J ? x['partner'] as J : <String, dynamic>{};
+                  final incoming = x['incoming'] == true;
+                  final accepted = x['status'] == 'accepted';
+                  return Container(
+                    padding: const EdgeInsets.all(12),
+                    decoration: BoxDecoration(
+                      color: cs.secondaryContainer.withValues(alpha: 0.65),
+                      borderRadius: BorderRadius.circular(14),
+                      border: Border.all(color: cs.outlineVariant),
+                    ),
+                    child: stack([
+                      Row(
+                        children: [
+                          CircleAvatar(
+                            radius: 18,
+                            backgroundColor: (accepted ? emerald : sky)
+                                .withValues(alpha: 0.14),
+                            child: Text(
+                              '${p['display_name'] ?? 'S'}'
+                                  .trim()
+                                  .substring(0, 1)
+                                  .toUpperCase(),
+                              style: TextStyle(
+                                fontWeight: FontWeight.w800,
+                                color: accepted ? emerald : sky,
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                heading('${p['display_name'] ?? 'Student'}', 14.5),
+                                if ((p['preferred_language'] ?? '').toString().isNotEmpty)
+                                  subtitleText(c, '${p['preferred_language']} · ${label('${p['learning_style'] ?? 'mixed'}')}'),
+                              ],
+                            ),
+                          ),
+                          pillBadge(
+                            accepted
+                                ? 'Connected'
+                                : incoming
+                                ? 'Incoming'
+                                : 'Pending',
+                            accepted
+                                ? emerald
+                                : incoming
+                                ? amber
+                                : sky,
+                          ),
+                        ],
+                      ),
+                      if ((x['message'] ?? '').toString().isNotEmpty)
+                        subtitleText(c, '"${x['message']}"'),
+                      wrap([
+                        if (accepted)
+                          button(
+                            'Messages',
+                            () => sheet(c, 'Messages', Messages(x)),
+                            true,
+                            Icons.chat_bubble_outline,
+                          )
+                        else if (incoming) ...[
+                          button(
+                            'Accept',
+                            () async {
+                              final r = await perform(
+                                c,
+                                'post /partners/accept',
+                                body: {'match_id': x['id']},
+                              );
+                              if (r != null && c.mounted) {
+                                ref.invalidate(dataProvider('/studio/connections'));
+                                toast(c, 'Partner request accepted!');
+                              }
+                            },
+                            true,
+                            Icons.check_rounded,
+                          ),
+                          outlinedBtn(
+                            'Decline',
+                            () async {
+                              if (!await confirm(c, 'Decline invitation?')) return;
+                              if (!c.mounted) return;
+                              await perform(c, "delete /studio/connections/${x['id']}");
+                              ref.invalidate(dataProvider('/studio/connections'));
+                            },
+                            icon: Icons.close_rounded,
+                          ),
+                        ] else
+                          outlinedBtn(
+                            'Cancel invite',
+                            () async {
+                              if (!await confirm(c, 'Cancel invitation?')) return;
+                              if (!c.mounted) return;
+                              await perform(c, "delete /studio/connections/${x['id']}");
+                              ref.invalidate(dataProvider('/studio/connections'));
+                            },
+                            icon: Icons.close_rounded,
+                          ),
+                      ]),
+                    ], 8),
+                  );
+                },
+              ),
+        ]),
+
+        // 3. Recommended Matches (only queried once profile exists — prevents 404 crash!)
+        if (profile != null)
+          Data('/partners/recommendations', (recData) {
+            final recs = recData is Map ? rows(recData['items']) : <J>[];
+            return box([
+              sectionHeader(
+                c,
+                'Recommended partners',
+                icon: Icons.auto_awesome_outlined,
+                color: emerald,
+                badge: '${recs.length}',
+              ),
+              if (recs.isEmpty)
+                subtitleText(
+                  c,
+                  'No matching study partners found yet. Check back as more students join!',
+                )
+              else
+                for (final item in recs)
+                  Builder(
+                    builder: (_) {
+                      final p = item['partner'] is J
+                          ? item['partner'] as J
+                          : <String, dynamic>{};
+                      final score = ((item['match_score'] as num?) ?? 0).round();
+                      final targetId = p['user_id']?.toString();
+                      return Container(
+                        padding: const EdgeInsets.all(13),
+                        decoration: BoxDecoration(
+                          color: cs.secondaryContainer.withValues(alpha: 0.65),
+                          borderRadius: BorderRadius.circular(14),
+                          border: Border.all(color: cs.outlineVariant),
+                        ),
+                        child: stack([
+                          Row(
+                            children: [
+                              CircleAvatar(
+                                radius: 19,
+                                backgroundColor: cs.primaryContainer,
+                                child: Text(
+                                  '${p['display_name'] ?? 'S'}'
+                                      .trim()
+                                      .substring(0, 1)
+                                      .toUpperCase(),
+                                  style: TextStyle(
+                                    fontWeight: FontWeight.w800,
+                                    color: cs.primary,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 10),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    heading('${p['display_name'] ?? 'Student'}', 15),
+                                    subtitleText(
+                                      c,
+                                      '${p['preferred_language'] ?? 'English'} · ${label('${p['learning_style'] ?? 'mixed'}')}',
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              pillBadge(
+                                '$score% match',
+                                score >= 70
+                                    ? emerald
+                                    : score >= 40
+                                    ? amber
+                                    : sky,
+                              ),
+                            ],
+                          ),
+                          if ((p['bio'] ?? '').toString().isNotEmpty)
+                            subtitleText(c, '${p['bio']}'),
+                          if (p['subjects'] is List &&
+                              (p['subjects'] as List).isNotEmpty)
+                            wrap([
+                              for (final s in p['subjects'] as List)
+                                pillBadge('$s', violet),
+                            ]),
+                          if (targetId != null)
+                            Align(
+                              alignment: Alignment.centerLeft,
+                              child: button(
+                                'Send request',
+                                () async {
+                                  final r = await action(
+                                    c,
+                                    'Send request',
+                                    'post /partners/request',
+                                    {'target_user_id': targetId},
+                                  );
+                                  if (r != null && c.mounted) {
+                                    ref.invalidate(dataProvider('/studio/connections'));
+                                    ref.invalidate(dataProvider('/partners/recommendations'));
+                                    toast(c, 'Study partner request sent!');
+                                  }
+                                },
+                                true,
+                                Icons.send_rounded,
+                              ),
+                            ),
+                        ], 8),
+                      );
+                    },
+                  ),
+            ]);
+          }),
+      ], 14);
+    });
+  }
+}
+
 class Messages extends ConsumerStatefulWidget {
   final J peer;
   const Messages(this.peer, {super.key});
@@ -216,52 +543,66 @@ class _Board extends State<Board> {
   }
 
   @override
-  Widget build(BuildContext c) => stack([
-    AspectRatio(
-      aspectRatio: 2,
-      child: LayoutBuilder(
-        builder: (_, size) {
-          void point(Offset pos) {
-            if (points.length < 450)
-              setState(
-                () => points.add([
-                  (pos.dx / size.maxWidth).clamp(0, 1),
-                  (pos.dy / size.maxHeight).clamp(0, 1),
-                ]),
-              );
-          }
+  Widget build(BuildContext c) {
+    return stack([
+      Container(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(color: Theme.of(c).colorScheme.outlineVariant),
+        ),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(13),
+          child: AspectRatio(
+            aspectRatio: 2,
+            child: LayoutBuilder(
+              builder: (_, size) {
+                void point(Offset pos) {
+                  if (points.length < 450)
+                    setState(
+                      () => points.add([
+                        (pos.dx / size.maxWidth).clamp(0, 1),
+                        (pos.dy / size.maxHeight).clamp(0, 1),
+                      ]),
+                    );
+                }
 
-          return GestureDetector(
-            onPanStart: (d) => point(d.localPosition),
-            onPanUpdate: (d) => point(d.localPosition),
-            onPanEnd: (_) {
-              if (points.isEmpty) return;
-              widget.send?.call('line', points);
-              setState(() {
-                lines = [
-                  ...lines.skip(math.max(0, lines.length - 299)),
-                  points,
-                ];
-                points = [];
-              });
-              save();
-            },
-            child: CustomPaint(
-              painter: Sketch([...widget.lines ?? lines, points]),
+                return GestureDetector(
+                  onPanStart: (d) => point(d.localPosition),
+                  onPanUpdate: (d) => point(d.localPosition),
+                  onPanEnd: (_) {
+                    if (points.isEmpty) return;
+                    widget.send?.call('line', points);
+                    setState(() {
+                      lines = [
+                        ...lines.skip(math.max(0, lines.length - 299)),
+                        points,
+                      ];
+                      points = [];
+                    });
+                    save();
+                  },
+                  child: CustomPaint(
+                    painter: Sketch([...widget.lines ?? lines, points]),
+                  ),
+                );
+              },
             ),
-          );
-        },
+          ),
+        ),
       ),
-    ),
-    if (widget.owner)
-      button('Clear board', () async {
-        if (await confirm(c, 'Clear drawing?') && mounted) {
-          widget.send?.call('clear', true);
-          setState(() => lines = []);
-          save();
-        }
-      }),
-  ]);
+      if (widget.owner)
+        Align(
+          alignment: Alignment.centerRight,
+          child: outlinedBtn('Clear board', () async {
+            if (await confirm(c, 'Clear drawing?') && mounted) {
+              widget.send?.call('clear', true);
+              setState(() => lines = []);
+              save();
+            }
+          }, icon: Icons.layers_clear_outlined),
+        ),
+    ]);
+  }
 }
 
 class Sketch extends CustomPainter {
@@ -419,7 +760,7 @@ class _Meeting extends State<Meeting> {
       if (!notesFocus.hasFocus) notes.text = state['notes'] ?? '';
     }
     if (kind == 'peers') {
-      people = m['list'];
+      people = m['list'] is J ? m['list'] : {};
       for (final k in peers.keys.toList()) {
         if (!people.containsKey(k)) drop(k);
       }
@@ -548,7 +889,29 @@ class _Meeting extends State<Meeting> {
           children: [
             stack([
               box([
-                heading('$status · ${people.length} participants'),
+                Row(
+                  children: [
+                    Container(
+                      width: 10,
+                      height: 10,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: status == 'Connected'
+                            ? emerald
+                            : status == 'Connecting…'
+                            ? amber
+                            : rose,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: heading(
+                        '$status · ${people.length} participants',
+                        16,
+                      ),
+                    ),
+                  ],
+                ),
                 if (status == 'Disconnected' || status == 'Connection failed')
                   button('Reconnect', () {
                     status = 'Connecting…';
@@ -680,11 +1043,11 @@ class _Meeting extends State<Meeting> {
                       });
                     }),
                   ],
-                  if (p != null) ...[
-                    heading(p['question']),
-                    for (int i = 0; i < p['options'].length; i++)
+                  if (p != null && p['votes'] is Map) ...[
+                    heading('${p['question'] ?? 'Poll'}', 16),
+                    for (int i = 0; i < (p['options'] as List? ?? []).length; i++)
                       button(
-                        "${p['options'][i]} · ${(p['votes'] as J).values.where((x) => x == i).length}",
+                        "${p['options'][i]} · ${(p['votes'] as Map).values.where((x) => x == i).length}",
                         () => send('vote', i),
                         p['votes'][self] == i,
                       ),

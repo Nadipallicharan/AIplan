@@ -22,7 +22,10 @@ final http =
               final token = await auth.currentUser?.getIdToken();
               if (token == null) throw 'Please sign in again.';
               o.headers['Authorization'] = 'Bearer $token';
-              if (o.path == '/auth/verify') o.data = {'id_token': token};
+              if (o.path == '/auth/verify') {
+                o.contentType = Headers.jsonContentType;
+                o.data = {'id_token': token};
+              }
               h.next(o);
             } catch (e) {
               h.reject(DioException(requestOptions: o, error: e));
@@ -36,14 +39,18 @@ String message(Object e) {
     final r = e.response?.data;
     if (r is Map) {
       final detail = r['detail'] ?? r['error']?['details'];
-      if (detail is List && detail.isNotEmpty)
+      if (detail is List && detail.isNotEmpty) {
         return detail
             .map(
-              (x) =>
-                  '${x['field'] ?? x['loc']?.last ?? 'Input'} · ${x['issue'] ?? x['msg']}',
+              (x) => x is Map
+                  ? '${x['field'] ?? (x['loc'] is List && (x['loc'] as List).isNotEmpty ? (x['loc'] as List).last : 'Input')} · ${x['issue'] ?? x['msg']}'
+                  : '$x',
             )
             .join('\n');
-      return r['message'] ?? 'Could not complete your request.';
+      }
+      final errMsg = r['error'] is Map ? r['error']['message'] : null;
+      return (r['message'] ?? errMsg ?? 'Could not complete your request.')
+          .toString();
     }
     if (CancelToken.isCancel(e)) return 'Cancelled';
     return e.response == null

@@ -10,7 +10,9 @@ J resolve(dynamic raw) {
 }
 
 List<J> fields(String op) {
-  final spec = catalog['ops'][op] as J, body = resolve(spec['schema']);
+  final spec = catalog['ops'][op] as J?;
+  if (spec == null) return [];
+  final body = resolve(spec['schema']);
   return [
     for (final p in rows(spec['params']))
       if (p['in'] != 'header')
@@ -217,8 +219,8 @@ class _Editor extends State<Editor> {
     if (f['format'] == 'binary')
       return stack([
         wrap([
-          button('Choose files', () => pick(false)),
-          button('Camera', () => pick(true)),
+          outlinedBtn('Choose files', () => pick(false), icon: Icons.upload_file_outlined),
+          outlinedBtn('Camera', () => pick(true), icon: Icons.camera_alt_outlined),
         ]),
         for (int i = 0; i < files.length; i++)
           ListTile(
@@ -312,12 +314,28 @@ class _Editor extends State<Editor> {
   Widget build(BuildContext c) => Padding(
     padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(c).bottom),
     child: SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(18, 0, 18, 30),
+      padding: const EdgeInsets.fromLTRB(18, 0, 18, 28),
       child: stack([
-        heading(widget.title, 22),
+        Row(
+          children: [
+            Expanded(child: heading(widget.title, 20)),
+            const CloseButton(),
+          ],
+        ),
         for (final e in entries) field(e),
         if (error != '')
-          Text(error, style: TextStyle(color: Theme.of(c).colorScheme.error)),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+            decoration: BoxDecoration(
+              color: rose.withValues(alpha: 0.1),
+              borderRadius: BorderRadius.circular(11),
+              border: Border.all(color: rose.withValues(alpha: 0.3)),
+            ),
+            child: Text(
+              error,
+              style: const TextStyle(color: rose, fontSize: 13, fontWeight: FontWeight.w500),
+            ),
+          ),
         if (busy) const LinearProgressIndicator(),
         button(widget.title, busy ? null : submit, true),
       ]),

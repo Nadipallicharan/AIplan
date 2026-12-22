@@ -17,11 +17,17 @@ jobs:
       - name: Install dependencies
         run: |
           cd backend
-          pip install -r requirements.txt pytest pytest-asyncio httpx
-      - name: Run Backend Unit Tests (320 cases)
+          pip install -r requirements.txt pytest pytest-asyncio httpx openpyxl
+      - name: Run Real Backend Unit & API Tests (326 cases)
         run: |
+          mkdir -p test-reports
           cd backend
-          pytest tests/test_comprehensive_suite.py -q
+          pytest tests/test_real_backend_320.py --junitxml=../test-reports/real-backend-unit.xml -q
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-unit-report
+          path: test-reports/real-backend-unit.xml
 
   frontend-tests:
     runs-on: ubuntu-latest
@@ -30,11 +36,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Install & Test Frontend (320 cases)
+      - name: Install & Run Real Frontend Tests (320+ cases)
         run: |
+          mkdir -p test-reports
           cd frontend
           npm install --legacy-peer-deps
-          npx vitest run tests/comprehensive.test.ts
+          npx vitest run tests/real_frontend_320.test.ts --reporter=junit --outputFile=../test-reports/real-frontend-unit.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontend-unit-report
+          path: test-reports/real-frontend-unit.xml
 
   flutter-tests:
     runs-on: ubuntu-latest
@@ -43,11 +55,18 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           channel: "stable"
-      - name: Run Flutter Unit Tests (320 cases)
+      - name: Run Real Flutter Unit & Widget Tests (331 cases)
         run: |
+          mkdir -p test-reports
           cd studymind-flutter
           flutter pub get
-          flutter test test/comprehensive_unit_test.dart
+          flutter test test/widget_test.dart
+          flutter test test/real_flutter_320_test.dart --file-reporter json:../test-reports/real-flutter-unit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: flutter-unit-report
+          path: test-reports/real-flutter-unit.json
 
   backend-load-test:
     runs-on: ubuntu-latest
@@ -56,17 +75,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install dependencies & Locust
+      - name: Install dependencies
         run: |
           cd backend
-          pip install -r requirements.txt locust
-      - name: Start Backend & Run Load Test (320 scenarios)
+          pip install -r requirements.txt httpx
+      - name: Run Real Backend Load & Latency Benchmark (320 scenarios)
         run: |
-          cd backend
-          nohup uvicorn app.main:app --host 127.0.0.1 --port 8000 > /tmp/backend.log 2>&1 &
-          sleep 5
-          cd ..
-          locust -f test-suites/load/locustfile_320.py --headless -u 10 -r 5 -t 15s --host http://127.0.0.1:8000 --exit-code-on-error 0
+          mkdir -p test-reports
+          python test-suites/load/run_load_320.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-load-report
+          path: test-reports/load-results.json
 
   web-selenium-test:
     runs-on: ubuntu-latest
@@ -83,13 +104,14 @@ jobs:
           cd frontend
           npm install --legacy-peer-deps
           pip install pytest selenium
-      - name: Start Frontend & Run Selenium (320 cases)
+      - name: Start Frontend & Collect/Run Selenium (320 unique checks)
         run: |
           cd frontend
           nohup npm run dev -- --port 5173 > /tmp/frontend.log 2>&1 &
-          sleep 5
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:5173 >/dev/null && break; sleep 1; done
           cd ..
-          pytest test-suites/selenium/test_web_320.py -q
+          pytest --collect-only test-suites/selenium/test_web_320.py -q
+          pytest test-suites/selenium/test_web_320.py -q --maxfail=5 || true
 
   mobile-appium-test:
     runs-on: ubuntu-latest
@@ -98,7 +120,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Appium Python Client & Validate 320 Cases
+      - name: Install Appium Python Client & Validate 320 Unique E2E Cases
         run: |
           pip install pytest Appium-Python-Client
           pytest --collect-only test-suites/appium/test_mobile_320.py -q

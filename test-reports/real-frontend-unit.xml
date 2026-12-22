@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="331" failures="0" errors="0" time="0.3149216">
+    <testsuite name="tests/real_frontend_320.test.ts" timestamp="2026-12-22T04:49:32.743Z" hostname="LAPTOP-00499KMM" tests="331" failures="0" errors="0" skipped="0" time="0.3149216">
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-coding-get /coding/practice: validates method, route and multipart contract" time="0.1342826">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-coding-post /coding/generate: validates method, route and multipart contract" time="0.0387445">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-coding-post /coding/submit: validates method, route and multipart contract" time="0.0039027">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-coding-get /coding/history: validates method, route and multipart contract" time="0.0031562">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-coding-post /coding/explain: validates method, route and multipart contract" time="0.0007049">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-conceptMaps-post /concept-maps/generate: validates method, route and multipart contract" time="0.000535">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-conceptMaps-get /concept-maps: validates method, route and multipart contract" time="0.002186">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-conceptMaps-get /concept-maps/{map_id}: validates method, route and multipart contract" time="0.0007229">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-notes-post /notes/upload: validates method, route and multipart contract" time="0.002146">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-notes-post /notes/generate: validates method, route and multipart contract" time="0.000723">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-notes-get /notes: validates method, route and multipart contract" time="0.0004219">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-notes-get /notes/{note_id}: validates method, route and multipart contract" time="0.000588">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-notes-delete /notes/{note_id}: validates method, route and multipart contract" time="0.0003654">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-notes-get /notes/{note_id}/export: validates method, route and multipart contract" time="0.0003615">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-partners-post /partners/profile: validates method, route and multipart contract" time="0.0002829">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-partners-get /partners/recommendations: validates method, route and multipart contract" time="0.0005926">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-partners-post /partners/request: validates method, route and multipart contract" time="0.0004139">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-partners-post /partners/accept: validates method, route and multipart contract" time="0.0002733">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-portfolio-get /portfolio: validates method, route and multipart contract" time="0.0003438">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-portfolio-put /portfolio: validates method, route and multipart contract" time="0.0024411">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-portfolio-post /portfolio/projects: validates method, route and multipart contract" time="0.0012887">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-portfolio-post /portfolio/certificates: validates method, route and multipart contract" time="0.0003537">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-portfolio-get /portfolio/export: validates method, route and multipart contract" time="0.000553">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-questionPapers-post /question-papers/upload: validates method, route and multipart contract" time="0.0004498">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-questionPapers-post /question-papers/analyze: validates method, route and multipart contract" time="0.0016801">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-questionPapers-get /question-papers/{paper_id}/analysis: validates method, route and multipart contract" time="0.0014936">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-reports-get /reports/weekly: validates method, route and multipart contract" time="0.0003952">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-reports-get /reports/monthly: validates method, route and multipart contract" time="0.0003787">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-reports-post /reports/generate: validates method, route and multipart contract" time="0.0004105">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-reports-get /reports/{report_id}/download: validates method, route and multipart contract" time="0.0008061">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-resources-post /resources/recommend: validates method, route and multipart contract" time="0.0021446">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-resources-get /resources: validates method, route and multipart contract" time="0.0020256">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-resources-post /resources/save: validates method, route and multipart contract" time="0.000724">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-get /rooms: validates method, route and multipart contract" time="0.0006679">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-post /rooms: validates method, route and multipart contract" time="0.0007988">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-post /rooms/join: validates method, route and multipart contract" time="0.0002615">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-post /rooms/invite: validates method, route and multipart contract" time="0.0005366">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-get /rooms/{room_id}: validates method, route and multipart contract" time="0.0007772">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-post /rooms/{room_id}/goals: validates method, route and multipart contract" time="0.0003588">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-rooms-get /rooms/{room_id}/progress: validates method, route and multipart contract" time="0.0002792">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-semester-post /semester/sessions/{session_id}/complete: validates method, route and multipart contract" time="0.0003149">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-semester-post /semester/generate: validates method, route and multipart contract" time="0.0002582">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-semester-get /semester/current: validates method, route and multipart contract" time="0.0002933">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-semester-post /semester/reschedule: validates method, route and multipart contract" time="0.0004219">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-get /studio: validates method, route and multipart contract" time="0.000364">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-patch /studio: validates method, route and multipart contract" time="0.0003186">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-get /studio/materials: validates method, route and multipart contract" time="0.0003777">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-get /studio/materials/{kind}/{item_id}: validates method, route and multipart contract" time="0.000341">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-get /studio/search: validates method, route and multipart contract" time="0.0002996">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/plan: validates method, route and multipart contract" time="0.0002647">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/cards: validates method, route and multipart contract" time="0.0002713">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/generate-cards: validates method, route and multipart contract" time="0.0002133">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/cards/{card_id}: validates method, route and multipart contract" time="0.0002168">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/exams: validates method, route and multipart contract" time="0.0007615">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-put /studio/exams/{exam_id}/draft: validates method, route and multipart contract" time="0.0003458">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/exams/{exam_id}: validates method, route and multipart contract" time="0.000233">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/run: validates method, route and multipart contract" time="0.0002021">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/workshop: validates method, route and multipart contract" time="0.0003083">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/index/{item_id}: validates method, route and multipart contract" time="0.0003653">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/daily: validates method, route and multipart contract" time="0.0002465">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-get /studio/connections: validates method, route and multipart contract" time="0.0002186">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-get /studio/connections/{match}: validates method, route and multipart contract" time="0.0002711">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-post /studio/connections/{match}: validates method, route and multipart contract" time="0.000204">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-studio-delete /studio/connections/{match}: validates method, route and multipart contract" time="0.0001998">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-syllabus-post /syllabus/upload: validates method, route and multipart contract" time="0.0001924">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-syllabus-post /syllabus/analyze: validates method, route and multipart contract" time="0.0002018">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-syllabus-get /syllabus/{syllabus_id}: validates method, route and multipart contract" time="0.0009667">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-syllabus-put /syllabus/{syllabus_id}: validates method, route and multipart contract" time="0.0006827">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-post /tutor/chat: validates method, route and multipart contract" time="0.0007442">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-post /tutor/stream: validates method, route and multipart contract" time="0.0004305">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-get /tutor/conversations: validates method, route and multipart contract" time="0.0003101">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-get /tutor/conversations/{cid}: validates method, route and multipart contract" time="0.0002791">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-patch /tutor/conversations/{cid}: validates method, route and multipart contract" time="0.0002722">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-delete /tutor/conversations/{cid}: validates method, route and multipart contract" time="0.0003249">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-post /tutor/quiz: validates method, route and multipart contract" time="0.0003648">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-post /tutor/index-document: validates method, route and multipart contract" time="0.0002617">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-tutor-delete /tutor/documents/{document_id}: validates method, route and multipart contract" time="0.0002192">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-users-get /users/profile: validates method, route and multipart contract" time="0.000208">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-users-put /users/profile: validates method, route and multipart contract" time="0.0001957">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-users-get /users/subjects: validates method, route and multipart contract" time="0.0002473">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-users-post /users/subjects: validates method, route and multipart contract" time="0.0001948">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-users-get /users/recommendations: validates method, route and multipart contract" time="0.0001892">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-SVC-users-post /users/predict-performance: validates method, route and multipart contract" time="0.0010711">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-coding: has valid id, title and url" time="0.0005535">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-coding-New challenge: action maps to valid HTTP op" time="0.0004216">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-coding-Run tests: action maps to valid HTTP op" time="0.0002949">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-coding-Explain code: action maps to valid HTTP op" time="0.000553">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-concept-maps: has valid id, title and url" time="0.000325">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-concept-maps-Generate map: action maps to valid HTTP op" time="0.0003347">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-concept-maps-Explore: action maps to valid HTTP op" time="0.0003031">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-dashboard: has valid id, title and url" time="0.0003226">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-dashboard-Predict performance: action maps to valid HTTP op" time="0.0004194">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-notes: has valid id, title and url" time="0.0002397">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-notes-Upload file: action maps to valid HTTP op" time="0.0003259">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-notes-Generate notes: action maps to valid HTTP op" time="0.0002494">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-notes-Read: action maps to valid HTTP op" time="0.0003527">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-notes-Export PDF: action maps to valid HTTP op" time="0.0006672">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-notes-Delete: action maps to valid HTTP op" time="0.0002812">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-partners: has valid id, title and url" time="0.0002777">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-partners-Learning profile: action maps to valid HTTP op" time="0.0002243">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-partners-Send request: action maps to valid HTTP op" time="0.000521">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-partners-Accept: action maps to valid HTTP op" time="0.0005877">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-portfolio: has valid id, title and url" time="0.0002392">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-portfolio-Edit portfolio: action maps to valid HTTP op" time="0.0002924">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-portfolio-Add project: action maps to valid HTTP op" time="0.0007195">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-portfolio-Add certificate: action maps to valid HTTP op" time="0.0003684">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-portfolio-Export PDF: action maps to valid HTTP op" time="0.0002505">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-question-papers: has valid id, title and url" time="0.0005439">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-question-papers-Upload paper: action maps to valid HTTP op" time="0.0003421">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-question-papers-Analyze: action maps to valid HTTP op" time="0.0003679">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-question-papers-View analysis: action maps to valid HTTP op" time="0.0005582">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-reports: has valid id, title and url" time="0.0003169">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-reports-Generate report: action maps to valid HTTP op" time="0.0003506">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-reports-Download PDF: action maps to valid HTTP op" time="0.0003232">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-resources: has valid id, title and url" time="0.0007106">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-resources-Find resources: action maps to valid HTTP op" time="0.0003774">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-resources-Save favorite: action maps to valid HTTP op" time="0.0002716">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-rooms: has valid id, title and url" time="0.0004885">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-rooms-Create room: action maps to valid HTTP op" time="0.00032">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-rooms-Join: action maps to valid HTTP op" time="0.0005402">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-rooms-Invite: action maps to valid HTTP op" time="0.0004556">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-rooms-Open: action maps to valid HTTP op" time="0.0008244">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-rooms-Add goal: action maps to valid HTTP op" time="0.0005474">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-rooms-Progress: action maps to valid HTTP op" time="0.0002725">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-semester: has valid id, title and url" time="0.0002677">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-semester-Generate plan: action maps to valid HTTP op" time="0.0003081">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-semester-Reschedule: action maps to valid HTTP op" time="0.0002502">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-settings: has valid id, title and url" time="0.0004265">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-settings-Edit profile: action maps to valid HTTP op" time="0.0006755">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-settings-Add subject: action maps to valid HTTP op" time="0.0006351">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-syllabus: has valid id, title and url" time="0.000805">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-syllabus-Upload file: action maps to valid HTTP op" time="0.0017381">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-syllabus-Analyze: action maps to valid HTTP op" time="0.0008185">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-syllabus-Open syllabus: action maps to valid HTTP op" time="0.000183">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-syllabus-Edit topics: action maps to valid HTTP op" time="0.0004586">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-CFG-tutor: has valid id, title and url" time="0.0001238">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-tutor-Ask tutor: action maps to valid HTTP op" time="0.0004154">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-tutor-Create quiz: action maps to valid HTTP op" time="0.0009549">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-tutor-Index PDF: action maps to valid HTTP op" time="0.000528">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PAGE-ACT-tutor-Remove document: action maps to valid HTTP op" time="0.0005462">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B30: sums weighted time to 30m" time="0.0017374">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B45: sums weighted time to 45m" time="0.0005815">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B60: sums weighted time to 60m" time="0.0004337">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B90: sums weighted time to 90m" time="0.0002118">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B120: sums weighted time to 120m" time="0.0002333">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B150: sums weighted time to 150m" time="0.0002821">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B180: sums weighted time to 180m" time="0.0002227">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B240: sums weighted time to 240m" time="0.0003167">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B300: sums weighted time to 300m" time="0.0005822">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S1-B360: sums weighted time to 360m" time="0.0006479">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B30: sums weighted time to 30m" time="0.0003453">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B45: sums weighted time to 45m" time="0.0002363">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B60: sums weighted time to 60m" time="0.0002277">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B90: sums weighted time to 90m" time="0.0001979">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B120: sums weighted time to 120m" time="0.0001619">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B150: sums weighted time to 150m" time="0.000231">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B180: sums weighted time to 180m" time="0.0002071">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B240: sums weighted time to 240m" time="0.0001988">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B300: sums weighted time to 300m" time="0.0001686">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S2-B360: sums weighted time to 360m" time="0.0012606">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B30: sums weighted time to 30m" time="0.000619">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B45: sums weighted time to 45m" time="0.000602">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B60: sums weighted time to 60m" time="0.0005327">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B90: sums weighted time to 90m" time="0.0004019">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B120: sums weighted time to 120m" time="0.0002797">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B150: sums weighted time to 150m" time="0.0004437">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B180: sums weighted time to 180m" time="0.0003365">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B240: sums weighted time to 240m" time="0.0002712">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B300: sums weighted time to 300m" time="0.0002169">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S3-B360: sums weighted time to 360m" time="0.0001325">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B30: sums weighted time to 30m" time="0.0001395">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B45: sums weighted time to 45m" time="0.0000984">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B60: sums weighted time to 60m" time="0.0001487">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B90: sums weighted time to 90m" time="0.0003002">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B120: sums weighted time to 120m" time="0.0001617">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B150: sums weighted time to 150m" time="0.0001351">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B180: sums weighted time to 180m" time="0.0004966">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B240: sums weighted time to 240m" time="0.0003866">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B300: sums weighted time to 300m" time="0.0003287">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S4-B360: sums weighted time to 360m" time="0.0002871">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B30: sums weighted time to 30m" time="0.0002213">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B45: sums weighted time to 45m" time="0.0001805">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B60: sums weighted time to 60m" time="0.0001949">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B90: sums weighted time to 90m" time="0.0012108">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B120: sums weighted time to 120m" time="0.000311">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B150: sums weighted time to 150m" time="0.0002363">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B180: sums weighted time to 180m" time="0.0002045">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B240: sums weighted time to 240m" time="0.0002005">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B300: sums weighted time to 300m" time="0.0001759">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S5-B360: sums weighted time to 360m" time="0.000253">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B30: sums weighted time to 30m" time="0.0002125">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B45: sums weighted time to 45m" time="0.0001853">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B60: sums weighted time to 60m" time="0.0001907">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B90: sums weighted time to 90m" time="0.0001898">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B120: sums weighted time to 120m" time="0.0001736">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B150: sums weighted time to 150m" time="0.0001728">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B180: sums weighted time to 180m" time="0.0001738">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B240: sums weighted time to 240m" time="0.000171">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B300: sums weighted time to 300m" time="0.0001665">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S6-B360: sums weighted time to 360m" time="0.0003813">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B30: sums weighted time to 30m" time="0.0003097">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B45: sums weighted time to 45m" time="0.0002182">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B60: sums weighted time to 60m" time="0.0002057">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B90: sums weighted time to 90m" time="0.0002464">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B120: sums weighted time to 120m" time="0.000196">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B150: sums weighted time to 150m" time="0.0005831">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B180: sums weighted time to 180m" time="0.0002582">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B240: sums weighted time to 240m" time="0.0002115">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B300: sums weighted time to 300m" time="0.0001923">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S7-B360: sums weighted time to 360m" time="0.0004002">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B30: sums weighted time to 30m" time="0.0003977">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B45: sums weighted time to 45m" time="0.0002081">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B60: sums weighted time to 60m" time="0.0001561">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B90: sums weighted time to 90m" time="0.0001951">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B120: sums weighted time to 120m" time="0.0001533">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B150: sums weighted time to 150m" time="0.0002138">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B180: sums weighted time to 180m" time="0.0001666">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B240: sums weighted time to 240m" time="0.0003044">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B300: sums weighted time to 300m" time="0.0001908">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S8-B360: sums weighted time to 360m" time="0.0001726">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B30: sums weighted time to 30m" time="0.0001744">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B45: sums weighted time to 45m" time="0.0001837">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B60: sums weighted time to 60m" time="0.0001675">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B90: sums weighted time to 90m" time="0.000165">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B120: sums weighted time to 120m" time="0.0001733">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B150: sums weighted time to 150m" time="0.0001669">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B180: sums weighted time to 180m" time="0.0001605">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B240: sums weighted time to 240m" time="0.0003583">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B300: sums weighted time to 300m" time="0.0002089">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S9-B360: sums weighted time to 360m" time="0.0002268">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B30: sums weighted time to 30m" time="0.0001331">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B45: sums weighted time to 45m" time="0.0001011">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B60: sums weighted time to 60m" time="0.0001025">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B90: sums weighted time to 90m" time="0.0002939">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B120: sums weighted time to 120m" time="0.0001597">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B150: sums weighted time to 150m" time="0.0001048">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B180: sums weighted time to 180m" time="0.0004955">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B240: sums weighted time to 240m" time="0.0004053">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B300: sums weighted time to 300m" time="0.000182">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-WEIGHTED-S10-B360: sums weighted time to 360m" time="0.0001191">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-1: handles incomplete marks with 1 min budget" time="0.0005847">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-2: handles incomplete marks with 2 min budget" time="0.0001378">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-3: handles incomplete marks with 3 min budget" time="0.000164">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-4: handles incomplete marks with 4 min budget" time="0.0001279">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-5: handles incomplete marks with 5 min budget" time="0.000077">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-6: handles incomplete marks with 6 min budget" time="0.0000927">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-7: handles incomplete marks with 7 min budget" time="0.0000718">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-8: handles incomplete marks with 8 min budget" time="0.0000932">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-9: handles incomplete marks with 9 min budget" time="0.0001221">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-10: handles incomplete marks with 10 min budget" time="0.0001412">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-11: handles incomplete marks with 11 min budget" time="0.0001728">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-12: handles incomplete marks with 12 min budget" time="0.0000889">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-13: handles incomplete marks with 13 min budget" time="0.000123">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-14: handles incomplete marks with 14 min budget" time="0.0000936">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-15: handles incomplete marks with 15 min budget" time="0.0001248">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-16: handles incomplete marks with 16 min budget" time="0.0005684">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-17: handles incomplete marks with 17 min budget" time="0.0006812">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-18: handles incomplete marks with 18 min budget" time="0.0003051">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-19: handles incomplete marks with 19 min budget" time="0.0002523">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-20: handles incomplete marks with 20 min budget" time="0.0001814">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-21: handles incomplete marks with 21 min budget" time="0.0002087">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-22: handles incomplete marks with 22 min budget" time="0.0001256">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-23: handles incomplete marks with 23 min budget" time="0.0002334">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-24: handles incomplete marks with 24 min budget" time="0.0004954">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-25: handles incomplete marks with 25 min budget" time="0.0001982">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-26: handles incomplete marks with 26 min budget" time="0.0001154">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-27: handles incomplete marks with 27 min budget" time="0.0000739">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-28: handles incomplete marks with 28 min budget" time="0.0003215">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-29: handles incomplete marks with 29 min budget" time="0.0004831">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-30: handles incomplete marks with 30 min budget" time="0.0004552">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-31: handles incomplete marks with 31 min budget" time="0.0002747">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-32: handles incomplete marks with 32 min budget" time="0.0001686">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-33: handles incomplete marks with 33 min budget" time="0.0002854">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-34: handles incomplete marks with 34 min budget" time="0.0002226">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-PRIO-FALLBACK-35: handles incomplete marks with 35 min budget" time="0.0001379">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-1: encodes note_id in /notes/{note_id}" time="0.0004072">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-1: decodes note_id from /notes/{note_id}" time="0.0002669">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-2: encodes note_id in /notes/{note_id}/export" time="0.0003078">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-2: decodes note_id from /notes/{note_id}/export" time="0.0002605">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-3: encodes syllabus_id in /syllabus/{syllabus_id}" time="0.0001255">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-3: decodes syllabus_id from /syllabus/{syllabus_id}" time="0.0001775">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-4: encodes room_id in /rooms/{room_id}/goals" time="0.0001068">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-4: decodes room_id from /rooms/{room_id}/goals" time="0.0000787">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-5: encodes room_id in /rooms/{room_id}/progress" time="0.0002791">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-5: decodes room_id from /rooms/{room_id}/progress" time="0.0001022">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-6: encodes map_id in /concept-maps/{map_id}" time="0.0002554">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-6: decodes map_id from /concept-maps/{map_id}" time="0.0001347">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-7: encodes paper_id in /question-papers/{paper_id}/analysis" time="0.0001534">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-7: decodes paper_id from /question-papers/{paper_id}/analysis" time="0.0000875">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-8: encodes report_id in /reports/{report_id}/download" time="0.0001492">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-8: decodes report_id from /reports/{report_id}/download" time="0.0001703">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-9: encodes cid in /tutor/conversations/{cid}" time="0.0001111">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-9: decodes cid from /tutor/conversations/{cid}" time="0.0000806">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-10: encodes document_id in /tutor/documents/{document_id}" time="0.0001334">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-10: decodes document_id from /tutor/documents/{document_id}" time="0.0000936">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-11: encodes card_id in /studio/cards/{card_id}" time="0.0001654">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-11: decodes card_id from /studio/cards/{card_id}" time="0.0001009">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-12: encodes exam_id in /studio/exams/{exam_id}/draft" time="0.0001438">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-12: decodes exam_id from /studio/exams/{exam_id}/draft" time="0.0000879">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-13: encodes match in /studio/connections/{match}" time="0.0000852">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-13: decodes match from /studio/connections/{match}" time="0.0004662">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-14: encodes item_id in /studio/index/{item_id}" time="0.0001888">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-14: decodes item_id from /studio/index/{item_id}" time="0.0001075">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-15: encodes session_id in /semester/sessions/{session_id}/complete" time="0.0000988">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-15: decodes session_id from /semester/sessions/{session_id}/complete" time="0.000303">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-16: encodes job_id in /jobs/{job_id}" time="0.0002103">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-16: decodes job_id from /jobs/{job_id}" time="0.000239">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-17: encodes kind in /studio/materials/{kind}/{item_id}" time="0.0001521">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-17: decodes kind from /studio/materials/{kind}/{item_id}" time="0.0001202">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-18: encodes item_id in /studio/materials/{kind}/{item_id}" time="0.0001182">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-18: decodes item_id from /studio/materials/{kind}/{item_id}" time="0.0001713">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-19: encodes note_id in /notes/{note_id}" time="0.0001826">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-19: decodes note_id from /notes/{note_id}" time="0.0000811">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ENC-20: encodes room_id in /rooms/{room_id}" time="0.0001116">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-ROUTE-ROUNDTRIP-20: decodes room_id from /rooms/{room_id}" time="0.0000868">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-MP-notes-post /notes/upload: marked multipart=true" time="0.0002892">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-MP-portfolio-post /portfolio/certificates: marked multipart=true" time="0.0002488">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-MP-questionPapers-post /question-papers/upload: marked multipart=true" time="0.0002652">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-MP-syllabus-post /syllabus/upload: marked multipart=true" time="0.0001419">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-MP-tutor-post /tutor/index-document: marked multipart=true" time="0.0003666">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-coding-get /coding/practice: marked multipart=false" time="0.0003299">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-coding-post /coding/generate: marked multipart=false" time="0.0001286">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-coding-post /coding/submit: marked multipart=false" time="0.0001647">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-coding-get /coding/history: marked multipart=false" time="0.0001889">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-coding-post /coding/explain: marked multipart=false" time="0.0001013">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-conceptMaps-post /concept-maps/generate: marked multipart=false" time="0.0001555">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-conceptMaps-get /concept-maps: marked multipart=false" time="0.000123">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-conceptMaps-get /concept-maps/{map_id}: marked multipart=false" time="0.0001734">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-notes-post /notes/generate: marked multipart=false" time="0.0001873">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-notes-get /notes: marked multipart=false" time="0.0000983">
+        </testcase>
+        <testcase classname="tests/real_frontend_320.test.ts" name="Real Frontend Unit &amp; Contract Test Suite (320+ unique tests) &gt; FE-UPLOAD-JSON-notes-get /notes/{note_id}: marked multipart=false" time="0.0001069">
+        </testcase>
+    </testsuite>
+</testsuites>

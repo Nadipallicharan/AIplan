@@ -80,14 +80,15 @@ class _GroupEditor extends State<GroupEditor> {
           for (final key in widget.schema['properties'].keys)
             itemField(row, key, widget.schema['properties'][key]),
           button(
-            'Remove ${widget.schema['title']}',
+            'Remove ${widget.schema['title'] ?? 'item'}',
             () => setState(() => widget.items.remove(row)),
           ),
         ]),
       ),
-    button(
-      '+ Add ${widget.schema['title']}',
+    outlinedBtn(
+      'Add ${widget.schema['title'] ?? 'item'}',
       () => setState(() => widget.items.add(<String, dynamic>{})),
+      icon: Icons.add_rounded,
     ),
   ]);
 }
@@ -159,8 +160,8 @@ class _Reader extends State<Reader> {
             },
           );
           if (c.mounted && saved != null) Navigator.pop(c);
-        }),
-        button('Ask tutor', () {
+        }, true, Icons.highlight_outlined),
+        outlinedBtn('Ask tutor', () {
           final text = selection.isEmpty ? widget.text : selection;
           Navigator.pop(c);
           router.go(
@@ -168,8 +169,8 @@ class _Reader extends State<Reader> {
               'Explain this passage: ${text.substring(0, math.min(text.length, 3500))}',
             ),
           );
-        }),
-        button('Make exam', () {
+        }, icon: Icons.auto_awesome_outlined),
+        outlinedBtn('Make exam', () {
           Navigator.pop(c);
           router.go(
             Uri(
@@ -182,7 +183,7 @@ class _Reader extends State<Reader> {
               },
             ).toString(),
           );
-        }),
+        }, icon: Icons.quiz_outlined),
       ]),
     ]);
   }

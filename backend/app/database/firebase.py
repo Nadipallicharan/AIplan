@@ -127,6 +127,7 @@ class FirebaseManager:
         except firebase_auth.RevokedIdTokenError as exc:
             raise AuthenticationError("Authentication token has been revoked", details="TOKEN_REVOKED") from exc
         except firebase_auth.InvalidIdTokenError as exc:
+            logger.warning("Invalid Firebase ID token: %s", exc)
             raise AuthenticationError("Invalid authentication token", details="TOKEN_INVALID") from exc
         except ConfigurationError:
             raise
